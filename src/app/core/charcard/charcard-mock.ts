@@ -31,7 +31,7 @@ export const CARDS : CharCard[] = [
         job : "Professeur, artisan",
         pronom : "il/le, al/le",
         sexuality : "Aromantique, asexuel",
-        race : "Dragon",
+        race : "",
         symbol : ""
     },
     {
@@ -42,7 +42,7 @@ export const CARDS : CharCard[] = [
         job : "Apprenti paysan",
         pronom : "il/le",
         sexuality : "Demi-romantique, hétérosexuel",
-        race : "Bestidé",
+        race : "Animidé",
         symbol : ""
     },
     {
@@ -92,7 +92,7 @@ export const CARDS : CharCard[] = [
     {
         id : "buster",
         surnom : "Buster",
-        prononciation : "/bystœʁ/",
+        prononciation : "/bœstœʁ/",
         birthday : "1 mai",
         job : "Apothicaire",
         pronom : "il/le",
@@ -155,5 +155,268 @@ export const CARDS : CharCard[] = [
         race : "Bestidé",
         symbol : ""
     },
-
+    {
+        id : "laztura",
+        surnom : "Laztura",
+        prononciation : "/laztyʁa/",
+        birthday : "9 octobre",
+        job : "Aide aux devoirs",
+        pronom : "al/la",
+        sexuality : "Inconnue",
+        race : "Arthridé",
+        symbol : ""
+    },
+    {
+        id : "claireachlys",
+        surnom : "Claire-Alchys, Clair",
+        prononciation : "/klɛʁ a.kils/, /klɛʁ/",
+        birthday : "5 septembre",
+        job : "Psychologue, éducateur",
+        pronom : "il/le",
+        sexuality : "Aromantique, asexuel",
+        race : "Scalidé",
+        symbol : ""
+    },
+    {
+        id : "alma",
+        surnom : "Alma, Doudou",
+        prononciation : "/al.ma/, /du.du/",
+        birthday : "20 mai",
+        job : "Professeur",
+        pronom : "elle/la",
+        sexuality : "Homoromantique, Homosexuelle",
+        race : "Hominidé",
+        symbol : ""
+    },
+    {
+        id : "soren",
+        surnom : "Soren",
+        prononciation : "/so̞ʁɛn/",
+        birthday : "9 avril",
+        job : "Concierge",
+        pronom : "elle/la",
+        sexuality : "Hétéroromantique, Pansexuelle",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "sam",
+        surnom : "Sam, Samariline, Sisi",
+        prononciation : "/sam/, /samaʁi.lin/, /si.si/",
+        birthday : "19 mars",
+        job : "Directrice",
+        pronom : "elle/la",
+        sexuality : "Hétéroromantique, Pansexuelle",
+        race : "Hominidé",
+        symbol : ""
+    },
+    {
+        id : "ezer",
+        surnom : "Ezer",
+        prononciation : "/es̻œ/ʁ/",
+        birthday : "1 avril",
+        job : "Surveillant",
+        pronom : "il/le",
+        sexuality : "Panromantique, Bisexuel",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "simini",
+        surnom : "Simini, Sim",
+        prononciation : "/si.mi.ni/, /sim/",
+        birthday : "20 septembre",
+        job : "",
+        pronom : "al/la",
+        sexuality : "Panromantique, Bisexuelle",
+        race : "Centaure",
+        symbol : ""
+    },
+    {
+        id : "ozzilon",
+        surnom : "Ozzilon, Ozzi, Oz",
+        prononciation : "/o.zi.lɔ̃/, /o.zi/, /ɔz/",
+        birthday : "27 mai",
+        job : "",
+        pronom : "il/le",
+        sexuality : "Inconnue",
+        race : "Animidé",
+        symbol : ""
+    },
+    {
+        id : "issae",
+        surnom : "Issæ",
+        prononciation : "/i.se/",
+        birthday : "12 octobre",
+        job : "",
+        pronom : "al/le",
+        sexuality : "Inconnue",
+        race : "Animidé",
+        symbol : ""
+    },
+    {
+        id : "turin",
+        surnom : "Turin, Bouh",
+        prononciation : "/ty.ʁin/, /bu/",
+        birthday : "24 mai",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Homoromantique, homosexuelle",
+        race : "Animidé",
+        symbol : ""
+    },
+    {
+        id : "agathe",
+        surnom : "Agathe",
+        prononciation : "/a.ɡat/",
+        birthday : "25 mai",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Biromantique, homosexuelle",
+        race : "Anthridé",
+        symbol : ""
+    },
+    {
+        id : "vashaya",
+        surnom : "Vashaya, Shasha",
+        prononciation : "/va.ʃa.ja/, /ʃa.ʃa/",
+        birthday : "25 mai",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Homoromantique, bisexuelle",
+        race : "Centaure",
+        symbol : ""
+    },
+    {
+        id : "eirian",
+        surnom : "Eirian, Eiri",
+        prononciation : "/ɛʁjan/, /ɛʁi/",
+        birthday : "28 août",
+        job : "",
+        pronom : "il/le",
+        sexuality : "Inconnue",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "meliana",
+        surnom : "Meliana, Mel",
+        prononciation : "/me.li.a.na/, /mel/",
+        birthday : "29 février",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Hétéroromantique, hétérosexuelle",
+        race : "Hominidé",
+        symbol : ""
+    },
+    {
+        id : "haarch",
+        surnom : "Haarch",
+        prononciation : "/aːʁʃ/",
+        birthday : "29 février",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Inconnue",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "fushu",
+        surnom : "Fushu, Chouchou",
+        prononciation : "/fu.ʃu/, /ʃuʃu/",
+        birthday : "26 décembre",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Inconnue",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "cybele",
+        surnom : "Cybèle, Belle",
+        prononciation : "/si.bɛl/, /bɛl/",
+        birthday : "17 août",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "Inconnue",
+        race : "Bestidé",
+        symbol : ""
+    },
+    {
+        id : "azken",
+        surnom : "Azken",
+        prononciation : "/az.kɛn/",
+        birthday : "28 avril",
+        job : "",
+        pronom : "il/le",
+        sexuality : "Hétéroromantique, hétérosexuel",
+        race : "Hominidé",
+        symbol : ""
+    },
+    {
+        id : "cotyledon",
+        surnom : "Cotylédon",
+        prononciation : "/kɔ.ti.le.dɔ̃/",
+        birthday : "27 avril",
+        job : "",
+        pronom : "il/le",
+        sexuality : "",
+        race : "Demi-vivant",
+        symbol : ""
+    },
+    {
+        id : "smala",
+        surnom : "Smala",
+        prononciation : "/sma.la/",
+        birthday : "13 octobre",
+        job : "",
+        pronom : "elle/la",
+        sexuality : "",
+        race : "Griffon",
+        symbol : ""
+    },
+    {
+        id : "felix",
+        surnom : "Félix",
+        prononciation : "/fe.liks/",
+        birthday : "15 novembre",
+        job : "",
+        pronom : "il/le",
+        sexuality : "Biromantique, bisexuel",
+        race : "Déminidé",
+        symbol : ""
+    },
+    {
+        id : "awoow",
+        surnom : "Awoow",
+        prononciation : "/awow/",
+        birthday : "22 avril",
+        job : "",
+        pronom : "il/le",
+        sexuality : "",
+        race : "Griffon",
+        symbol : ""
+    },
+    {
+        id : "oun",
+        surnom : "Oun",
+        prononciation : "/un/",
+        birthday : "20 juin",
+        job : "",
+        pronom : "il/le",
+        sexuality : "",
+        race : "Griffon",
+        symbol : ""
+    },
+    {
+        id : "silene",
+        surnom : "Silène, Agrou",
+        prononciation : "/si.lɛn/, /a.ɡʁu/",
+        birthday : "22 février",
+        job : "",
+        pronom : "il/le",
+        sexuality : "",
+        race : "",
+        symbol : ""
+    }
 ]
