@@ -11,6 +11,7 @@ import { BackarrowComponent } from './backarrow/backarrow.component';
 import { PopupComponent } from './popup/popup.component';
 import { CharcardComponent } from './charcard/charcard.component';
 import { FaqQuestionComponent } from './faq-question/faq-question.component';
+import { GalerieComponent } from './galerie/galerie.component';
 
 @NgModule({
   declarations: [
@@ -23,7 +24,8 @@ import { FaqQuestionComponent } from './faq-question/faq-question.component';
     BackarrowComponent,
     PopupComponent,
     CharcardComponent,
-    FaqQuestionComponent
+    FaqQuestionComponent, 
+    GalerieComponent
   ],
   imports: [
     CommonModule,
@@ -40,7 +42,8 @@ import { FaqQuestionComponent } from './faq-question/faq-question.component';
     BackarrowComponent,
     PopupComponent,
     CharcardComponent,
-    FaqQuestionComponent
+    FaqQuestionComponent,
+    GalerieComponent
   ]
 })
 export class CoreModule { }

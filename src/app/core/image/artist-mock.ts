@@ -228,5 +228,53 @@ export const ARTISTS : Artist[] = [
     {
         nom : "taxiicab",
         lien : "https://toyhou.se/taxiicab"
+    },
+    {
+        nom : "SoftieTheQuail",
+        lien : "https://toyhou.se/SoftieTheQuail"
+    },
+    {
+        nom : "Soup",
+        lien : "https://artfight.net/~soupofnova"
+    },
+    {
+        nom : "kyalebi",
+        lien : "https://sites.google.com/view/kyalebi-illustration/networks?authuser=0"
+    },
+    {
+        nom : "robyn_hoothoot",
+        lien : "https://toyhou.se/robyn_hoothoot"
+    },
+    {
+        nom : "grettiemy",
+        lien : "https://www1.flightrising.com/clan-profile/529871"
+    },
+    {
+        nom : "Temere",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=422928"
+    },
+    {
+        nom : "Akumaatcha",
+        lien : "https://toyhou.se/Akumaatcha"
+    },
+    {
+        nom : "alexalience",
+        lien : "https://toyhou.se/alexalience"
+    },
+    {
+        nom : "DragonFrootii",
+        lien : "https://toyhou.se/DragonFrootii"
+    },
+    {
+        nom : "Orcah",
+        lien : "https://toyhou.se/Orcah"
+    },
+    {
+        nom : "FelixDW",
+        lien : "https://toyhou.se/FelixDW"
+    },
+    {
+        nom : "Aorta",
+        lien : "https://toyhou.se/Aorta"
     }
 ]

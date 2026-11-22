@@ -7,9 +7,18 @@
             <p>Surnom :        {{char?.surnom}}</p>
             <p>Prononciation : {{char?.prononciation}}</p>
             <p>Pronoms :       {{char?.pronom}}</p>
-            <p>Anniversaire :  {{char?.birthday}}</p>
-            <p>Sexualité :     {{char?.sexuality}}</p>
-            <p>Métiers :       {{char?.job}}</p>
+            @if (char?.birthday){
+                <p>Anniversaire :  {{char.birthday}}</p>
+            }
+            @if (char?.sexuality){
+                <p>Sexualité :     {{char.sexuality}}</p>
+            }
+            @if (char?.job){
+                <p>Métiers :       {{char.job}}</p>
+            }
+            @if (char?.symbol){
+                <p>Symbole :       <app-image img="{{char.symbol}}" alt="Newni" artist="Newni"></app-image></p>
+            }
         </div>
     </app-flexbox>
 </div>

@@ -1,0 +1,16 @@
+@if (galerie) {
+    <div class="galerie-container">
+        @for (imageUrl of galerie.img; track $index) {
+        <div class="galerie-item">
+            <app-image
+            [img]="galerie.path + galerie.img[$index]"
+            [artist]="galerie.artist[$index]"
+            [alt]="galerie.artist[$index]"
+            height="100%">
+            </app-image>
+        </div>
+        }
+    </div>
+} @else {
+    <p class="galerie-empty">Galerie introuvable.</p>
+}
