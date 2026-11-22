@@ -10,6 +10,7 @@ import { FlexboxComponent } from './flexbox/flexbox.component';
 import { BackarrowComponent } from './backarrow/backarrow.component';
 import { PopupComponent } from './popup/popup.component';
 import { CharcardComponent } from './charcard/charcard.component';
+import { FaqQuestionComponent } from './faq-question/faq-question.component';
 
 @NgModule({
   declarations: [
@@ -21,7 +22,8 @@ import { CharcardComponent } from './charcard/charcard.component';
     FlexboxComponent,
     BackarrowComponent,
     PopupComponent,
-    CharcardComponent
+    CharcardComponent,
+    FaqQuestionComponent
   ],
   imports: [
     CommonModule,
@@ -37,7 +39,8 @@ import { CharcardComponent } from './charcard/charcard.component';
     FlexboxComponent,
     BackarrowComponent,
     PopupComponent,
-    CharcardComponent
+    CharcardComponent,
+    FaqQuestionComponent
   ]
 })
 export class CoreModule { }

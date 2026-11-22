@@ -1,5 +1,4 @@
 import { Component, Input } from '@angular/core';
-import { CoreModule } from '../core.module';
 import { CharCard } from './charcard.model';
 import { CARDS } from './charcard-mock';
 

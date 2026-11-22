@@ -14,8 +14,6 @@ $mobile-breakpoint: 768px;
   gap: 1.25rem;
   width: 100%;
 
-  // Sur la seconde ligne (desktop), on inverse l'ordre visuel pour que
-  // la bulle soit à gauche et l'icône à droite comme sur le croquis.
   &--second {
     justify-content: flex-end;
   }

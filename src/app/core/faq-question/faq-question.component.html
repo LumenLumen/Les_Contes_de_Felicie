@@ -1,0 +1,17 @@
+@for (question of questions; track $index) {
+    <div class="question">
+        <p class="qu">{{ question.question }}</p>
+        @if (question.who_ask != ""){
+            <p class="ask">Une question de <a href={{question.who_ask_link}}>{{question.who_ask}}</a></p>
+        }
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="{{question.img}}" artist="{{question.artist}}"></app-image>
+            </div>
+            <div content>
+                <p>{{ question.answer }}</p>
+            </div>
+        </app-flexbox>
+    </div>
+    
+}
