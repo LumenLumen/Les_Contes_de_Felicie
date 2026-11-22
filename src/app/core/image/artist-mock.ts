@@ -140,5 +140,93 @@ export const ARTISTS : Artist[] = [
     {
         nom : "Easy",
         lien : "https://ko-fi.com/easypsealemon"
+    },
+    {
+        nom : "LokiCuddly",
+        lien : "https://toyhou.se/LokiCuddly"
+    },
+    {
+        nom : "tysonturnpike",
+        lien : "https://toyhou.se/tysonturnpike"
+    },
+    {
+        nom : "emburs",
+        lien : "https://toyhou.se/emburs"
+    },
+    {
+        nom : "CLDire09",
+        lien : "https://artfight.net/~CLDire09"
+    },
+    {
+        nom : "ForbiddenBeans",
+        lien : "https://artfight.net/~ForbiddenBeans"
+    },
+    {
+        nom : "Alix",
+        lien : "https://artfight.net/~AlphaLoupBlanc"
+    },
+    { 
+        nom: "OpossumInATrenchCoat",
+        lien : "https://toyhou.se/OpossumInATrenchCoat"
+    },
+    {
+        nom : "Citrispace",
+        lien : "https://toyhou.se/Citrispace"
+    },
+    {
+        nom : "Tamiami",
+        lien : "https://toyhou.se/Tamiami"
+    },
+    {
+        nom : "Katerinalovefox",
+        lien : "https://toyhou.se/Katerinalovefox"
+    },
+    {
+        nom : "Wulpi",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=533166"
+    },
+    {
+        nom : "la_fille_au_pogona38",
+        lien : "https://instagram.com/la_fille_au_pogona38?igshid=1xc0mha05o9zu"
+    },
+    {
+        nom : "xwcaa",
+        lien : "https://instagram.com/xwcaa?igshid=t2wqe2nbzckn"
+    },
+    {
+        nom : "eacbq1211",
+        lien : "https://www1.flightrising.com/clan-profile/417736"
+    },
+    {
+        nom : "BattyRaccoon",
+        lien : "https://toyhou.se/BattyRaccoon"
+    },
+    {
+        nom : "cassiopessa",
+        lien : "https://instagram.com/cassiopessa_yuiinah?igshid=p25prcuqkdtj"
+    },
+    {
+        nom : "PuppyDawging",
+        lien : "https://toyhou.se/PuppyDawging"
+    },
+    {
+        nom : "SharkiGutz",
+        lien : "https://toyhou.se/SharkiGutz"
+    },
+    {
+        nom : "miss_samychan",
+        lien : "https://toyhou.se/miss_samychan"
+    },
+    {
+        nom : "Manitka",
+        lien : "https://toyhou.se/Manitka"
+    },
+    {
+        nom : "JestersHouse",
+        lien : "https://toyhou.se/JestersHouse"
+    },
+    {
+        nom : "taxiicab",
+        lien : "https://toyhou.se/taxiicab"
     }
 ]

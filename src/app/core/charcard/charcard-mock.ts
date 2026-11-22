@@ -8,7 +8,7 @@ export const CARDS : CharCard[] = [
         birthday : "28 avril",
         job : "",
         pronom : "il/le",
-        sexuality : "Inconnu",
+        sexuality : "",
         race : "Dragon des montagnes",
         symbol : ""
     },
