@@ -21,6 +21,8 @@ import { GrimgrimComponent } from './liste/grimgrim/grimgrim.component';
 import { HedychiumComponent } from './liste/hedychium/hedychium.component';
 import { SebanComponent } from './liste/seban/seban.component';
 import { VerveineComponent } from './liste/verveine/verveine.component';
+import { NaComponent } from './liste/na/na.component';
+
 
 const routes: Routes = [
   { path: '', component: MainComponent },
@@ -41,7 +43,8 @@ const routes: Routes = [
   { path: 'grimgrim', component: GrimgrimComponent},
   { path: 'hedychium', component: HedychiumComponent},
   { path: 'seban', component: SebanComponent},
-  { path: 'verveine', component: VerveineComponent}
+  { path: 'verveine', component: VerveineComponent},
+  { path: 'na', component: NaComponent}
 ];
 
 @NgModule({
@@ -63,7 +66,8 @@ const routes: Routes = [
     GrimgrimComponent,
     HedychiumComponent,
     SebanComponent,
-    VerveineComponent
+    VerveineComponent,
+    NaComponent
   ],
   imports: [
     CommonModule,

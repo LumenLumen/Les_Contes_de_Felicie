@@ -276,5 +276,25 @@ export const ARTISTS : Artist[] = [
     {
         nom : "Aorta",
         lien : "https://toyhou.se/Aorta"
+    },
+    {
+        nom : "Nai",
+        lien : "https://naiyenzo.carrd.co/#tos"
+    },
+    {
+        nom : "INFANTEATER",
+        lien : "https://toyhou.se/INFANTEATER"
+    },
+    {
+        nom : "velelle",
+        lien : "https://toyhou.se/velelle"
+    },
+    {
+        nom : "CrescentCaribou",
+        lien : "https://toyhou.se/CrescentCaribou"
+    },
+    {
+        nom : "Kaleidoscopezzz",
+        lien : "https://toyhou.se/Kaleidoscopezzz"
     }
 ]

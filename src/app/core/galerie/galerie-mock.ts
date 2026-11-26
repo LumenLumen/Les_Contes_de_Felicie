@@ -165,4 +165,38 @@ export const GALERIES : Galerie[] = [
             "Temere"
         ]
     },
+    {
+        id : "na",
+        path : "assets/Na/",
+        img : [
+            "CrescentCaribou.png",
+            "fyrenos2.png",
+            "Kaleidoscopezzz.jpg",
+            "Nai.webp",
+            "newni.png"
+
+        ],
+        artist : [
+            "CrescentCaribou",
+            "fyrenos",
+            "Kaleidoscopezzz",
+            "Nai",
+            "Newni"
+        ]
+    },
+    {
+        id : "na-item",
+        path : "assets/Na/",
+        img : [
+            "fyrenos.png",
+            "INFANTEATER.png",
+            "velelle.jpg"
+
+        ],
+        artist : [
+            "fyrenos",
+            "INFANTEATER",
+            "velelle"
+        ]
+    },
 ]

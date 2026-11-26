@@ -1,0 +1,15 @@
+:host {
+    --bg-color: #4d744d;
+    --main-color: #c2be8e;
+    --secondary-color : #2e7c80;
+    --tertiary-color: #0e3220;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--main-color);
+    text-shadow: 0px 0px 4px var(--secondary-color);
+}
+
+p {
+    color: var(--tertiary-color);
+}
