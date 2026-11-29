@@ -126,18 +126,20 @@
     </div>
 
     <!-- Galerie d'images de la relation -->
-    <details class="relation-gallery" *ngIf="relation.imagePaths.length">
-        <summary>En voir plus ({{ relation.imagePaths.length }} images)</summary>
+    <details class="relation-gallery" *ngIf="allImages.length">
+        <summary>En voir plus ({{ allImages.length }} images dont {{ spoilerImages.length }} masquée(s))</summary>
 
-            <div class="relation-gallery__images">
-                <app-image
-                    *ngFor="let imgPath of relation.imagePaths; let i = index"
-                    [img]="imgPath"
-                    [alt]="'Illustration de la relation ' + relation.id"
-                    [artist]="relation.artists[i] ?? ''"
-                    [height]="200">
-                </app-image>
-            </div>
+        <!-- Images non spoilées -->
+        <div class="relation-gallery__images" *ngIf="standardImages.length">
+            <app-image
+                *ngFor="let item of standardImages"
+                [img]="item.src"
+                [alt]="item.alt"
+                [artist]="item.artist"
+                [height]="200"
+                [spoiler]="item.spoiler">
+            </app-image>
+        </div>
     </details>
 </article>
 <br><br>

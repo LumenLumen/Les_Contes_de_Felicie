@@ -1,8 +1,11 @@
 import { Galerie } from "./galerie.model";
 
 export const GALERIES : Galerie[] = [
+
+    /* PIGNÉ */
     {
         id : "pigne",
+        spoiler : false,
         path : "assets/Pigne/",
         img : [
             "Alix.png",
@@ -96,9 +99,12 @@ export const GALERIES : Galerie[] = [
             "xwcaa",
         ]
     },
-        {
+
+    /* VERVEINE */
+    {
         id : "verveine-cat",
-        path : "assets/Verveine/",
+        spoiler : false,
+        path : "assets/Verveine/Felin/",
         img : [
             "Akumaatcha.png",
             "alexalience.png",
@@ -118,9 +124,6 @@ export const GALERIES : Galerie[] = [
             "newni2.jpg",
             "newni3.jpg",
             "newni4.jpg",
-            "newni.png",
-            "newni2.png",
-            "newni3.png",
             "newni4.png",
             "newni5.png",
             "newni6.png",
@@ -160,13 +163,61 @@ export const GALERIES : Galerie[] = [
             "Newni",
             "Newni",
             "Newni",
-            "Newni",
             "Orcah",
             "Temere"
         ]
     },
+
+    {
+        id : "verveine-old-outfit",
+        spoiler : false,
+        path : "assets/Verveine/OldOutfits/",
+        img : [
+            "covvboyink.png",
+            "DemonsBane.jpg",
+            "jasy.jpg",
+            "Lightrays.jpg",
+            "Mimots.png",
+            "newni.jpg",
+            "newni.png",
+            "newni1.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "newni6.png",
+            "newni7.png",
+            "newni8.png",
+            "newni9.png",
+            "newni10.png",
+            "Unethical_Artist.jpg",
+        ],
+        artist : [
+            "covvboyink",
+            "DemonsBane",
+            "jasy",
+            "Lightrays",
+            "Mimots",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Unethical_Artist",
+        ]
+    },
+
+    /* NA */
     {
         id : "na",
+        spoiler : false, 
         path : "assets/Na/",
         img : [
             "CrescentCaribou.png",
@@ -184,8 +235,10 @@ export const GALERIES : Galerie[] = [
             "Newni"
         ]
     },
+
     {
         id : "na-item",
+        spoiler : false,
         path : "assets/Na/",
         img : [
             "fyrenos.png",

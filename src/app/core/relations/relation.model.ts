@@ -10,6 +10,4 @@ export interface Relation {
     id: string;
     characterIds: [string, string];
     opinions: [RelationUnique, RelationUnique];
-    imagePaths: string[];
-    artists:string[];
 }

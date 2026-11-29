@@ -31,7 +31,7 @@ export class MainComponent implements OnInit {
 
   ngOnInit(): void {
     this.allRelations = this.relationsService.getAllRelation();
-    this.relations = [...this.allRelations];
+    this.relations = this.sortByImageCount(this.allRelations);
 
     const charSet = new Set<string>();
     for (const rel of this.allRelations) {
@@ -47,6 +47,14 @@ export class MainComponent implements OnInit {
     }
     this.availableCharacters = Array.from(charSet).sort((a, b) =>
       a.localeCompare(b)
+    );
+  }
+
+  private sortByImageCount(relations: Relation[]): Relation[] {
+    return [...relations].sort(
+        (a, b) =>
+            this.relationsService.getImageCountForRelation(a) -
+            this.relationsService.getImageCountForRelation(b)
     );
   }
 
@@ -85,9 +93,8 @@ export class MainComponent implements OnInit {
       matchAllOpinions: this.matchAllOpinions,
     };
 
-    this.relations = this.relationsService.filterRelations(
-      criteria,
-      this.allRelations
+    this.relations = this.sortByImageCount(
+      this.relationsService.filterRelations(criteria, this.allRelations)
     );
   }
 
@@ -99,6 +106,6 @@ export class MainComponent implements OnInit {
     this.minNote = null;
     this.maxNote = null;
     this.matchAllOpinions = false;
-    this.relations = [...this.allRelations];
+    this.relations = this.sortByImageCount(this.allRelations);
   }
 }

@@ -296,5 +296,77 @@ export const ARTISTS : Artist[] = [
     {
         nom : "Kaleidoscopezzz",
         lien : "https://toyhou.se/Kaleidoscopezzz"
+    },
+    {
+        nom : "GiraffewithFreckles",
+        lien : "https://toyhou.se/GiraffewithFreckles"
+    },
+    {
+        nom : "Duskenvale",
+        lien : "https://toyhou.se/Duskenvale"
+    },
+    {
+        nom : "Leigh_3Sky_3",
+        lien : "https://toyhou.se/Leigh_3Sky_3"
+    },
+    {
+        nom : "draltex",
+        lien : "https://toyhou.se/draltex"
+    },
+    {
+        nom : "ruhopeura",
+        lien : "https://toyhou.se/ruhopeura"
+    },
+    {
+        nom : "SMUNK",
+        lien : "https://toyhou.se/SMUNK"
+    },
+    {
+        nom : "M0nster_tea",
+        lien : "https://toyhou.se/M0nster_tea"
+    },
+    {
+        nom : "BadHex",
+        lien : "https://toyhou.se/BadHex"
+    },
+    {
+        nom : "covvboyink",
+        lien : "https://toyhou.se/covvboyink"
+    },
+    {
+        nom : "jasy",
+        lien : "https://toyhou.se/jasy"
+    },
+    {
+        nom : "Mimots",
+        lien : "https://dappervolk.com/profile/1797"
+    },
+    {
+        nom : "DemonsBane",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=520747"
+    },
+    {
+        nom : "Unethical_Artist",
+        lien : "https://toyhou.se/Unethical_Artist"
+    },
+    {
+        nom : "Lightrays",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=551608"
+    },
+    {
+        nom : "Lightsky",
+        lien : "https://artfight.net/~Lightsky"
+    },
+    {
+        nom : "Almog",
+        lien : "https://toyhou.se/Almog"
+    },
+    {
+        nom : "Halaalbun",
+        lien : "https://vgen.co/Halaalbun"
+    },
+    {
+        nom : ".sheenon",
+        lien : "https://discord.com/users/779423970357149716"
     }
 ]

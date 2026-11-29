@@ -1,10 +1,19 @@
 import { Component, Input, OnChanges } from '@angular/core';
 import { Relation, RelationUnique } from '../../../core/relations/relation.model';
+import { Galerie } from '../../../core/galerie/galerie.model';
+import { RelationsService } from '../../../core/relations/relations.service';
 
 export type HeartVisualState =
   | 'broken-full' // Cœur brisé plein (notes 0..4)
   | 'intact-full' // Cœur entier plein (notes 6..10)
   | 'empty';      // Cœur non rempli
+
+export interface RelationGalleryItem {
+  src: string;
+  alt: string;
+  artist: string;
+  spoiler: boolean;
+}
 
 @Component({
   standalone: false,
@@ -14,15 +23,61 @@ export type HeartVisualState =
 })
 export class RelationComponent implements OnChanges {
   @Input({ required: true }) relation!: Relation;
+  @Input() galeries?: Galerie[];
 
   firstOpinion?: RelationUnique;
   secondOpinion?: RelationUnique;
 
+  galeriesRelation: Galerie[] = [];
+  standardImages: RelationGalleryItem[] = [];
+  spoilerImages: RelationGalleryItem[] = [];
+  allImages: RelationGalleryItem[] = [];
+
   readonly heartSlots = [1, 2, 3, 4, 5];
+
+  constructor(private relationsService: RelationsService) {}
 
   ngOnChanges(): void {
     this.firstOpinion = this.relation?.opinions?.[0];
     this.secondOpinion = this.relation?.opinions?.[1];
+
+    this.loadRelationGaleries();
+  }
+
+  private loadRelationGaleries(): void {
+    if (!this.relation) {
+      this.galeriesRelation = [];
+      this.standardImages = [];
+      this.spoilerImages = [];
+      this.allImages = [];
+      return;
+    }
+
+    this.galeriesRelation = this.relationsService.getGaleriesForRelation(
+      this.relation,
+      this.galeries
+    );
+
+    const items: RelationGalleryItem[] = [];
+
+    for (const galerie of this.galeriesRelation) {
+      const basePath = galerie.path ?? '';
+      const count = Math.min(galerie.img?.length ?? 0, galerie.artist?.length ?? 0);
+
+      for (let i = 0; i < count; i++) {
+        const artist = galerie.artist[i] ?? '';
+        items.push({
+          src: `${basePath}${galerie.img[i]}`,
+          alt: artist || `Image de la galerie ${galerie.id}`,
+          artist,
+          spoiler: Boolean(galerie.spoiler),
+        });
+      }
+    }
+
+    this.standardImages = items.filter((item) => !item.spoiler);
+    this.spoilerImages = items.filter((item) => item.spoiler);
+    this.allImages = items;
   }
 
   /**
