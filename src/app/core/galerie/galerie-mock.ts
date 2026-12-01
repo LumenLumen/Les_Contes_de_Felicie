@@ -252,4 +252,53 @@ export const GALERIES : Galerie[] = [
             "velelle"
         ]
     },
+
+    /* MIELLE */
+    {
+        id : "mielle",
+        spoiler : false,
+        path : "assets/Mielle/",
+        img : [
+            "BakaSorcery.png",
+            "BakaSorcery2.png",
+            "caiindyGuts.jpg",
+            "Funzo.jpg",
+            "fyrenos.png",
+            "fyrenos2.png",
+            "Hiroko.png",
+            "MadPixelle.jpg",
+            "newni.gif",
+            "newni.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "Royal_Purr.png",
+            "Soarky.png",
+            "SoftieTheQuail.jpg",
+            "Vukk.gif"
+
+        ],
+        artist : [
+            "BakaSorcery",
+            "BakaSorcery",
+            "caiindyGuts",
+            "Funzo",
+            "fyrenos",
+            "fyrenos",
+            "Hiroko",
+            "MadPixelle",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Royal_Purr",
+            "Soarky",
+            "SoftieTheQuail",
+            "Vukk",
+
+        ]
+    },
 ]

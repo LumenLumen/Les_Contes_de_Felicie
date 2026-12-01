@@ -368,5 +368,29 @@ export const ARTISTS : Artist[] = [
     {
         nom : ".sheenon",
         lien : "https://discord.com/users/779423970357149716"
+    },
+    {
+        nom : "Ako",
+        lien : "https://toyhou.se/ako_0ivart"
+    },
+    {
+        nom : "Hiroko",
+        lien : "https://www.tiktok.com/@mrs.hiroko"
+    },
+    {
+        nom : "Royal_Purr",
+        lien : "https://toyhou.se/Royal_Purr"
+    },
+    {
+        nom : "Funzo",
+        lien : "https://artfight.net/~Funzo"
+    },
+    {
+        nom : "Soarky",
+        lien : "https://toyhou.se/Soarky"
+    },
+    {
+        nom : "caiindyGuts",
+        lien : "https://toyhou.se/caiindyGuts"
     }
 ]
