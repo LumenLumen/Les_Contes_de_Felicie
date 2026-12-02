@@ -392,5 +392,137 @@ export const ARTISTS : Artist[] = [
     {
         nom : "caiindyGuts",
         lien : "https://toyhou.se/caiindyGuts"
+    },
+    {
+        nom : "Alec",
+        lien : "https://vgen.co/fwoggydweller"
+    },
+    {
+        nom : "missingparcel",
+        lien : "https://parcomms.carrd.co/#examples"
+    },
+    {
+        nom : "spookiesncream",
+        lien : "https://toyhou.se/spookiesncream"
+    },
+    {
+        nom : "Shrimpgogurt",
+        lien : "https://toyhou.se/Shrimpgogurt"
+    },
+    {
+        nom : "anactualrat",
+        lien : "https://artfight.net/~anactualrat"
+    },
+    {
+        nom : "wormby",
+        lien : "https://toyhou.se/wormby"
+    },
+    {
+        nom : "Sibertooth1",
+        lien : "https://toyhou.se/Sibertooth1"
+    },
+    {
+        nom : "lemon_lemon55",
+        lien : "https://artfight.net/~lemon_lemon55"
+    },
+    {
+        nom : "TappyFox",
+        lien : "https://toyhou.se/TappyFox"
+    },
+    {
+        nom : "cappuddino",
+        lien : "https://discord.com/users/936034618174480424"
+    },
+    {
+        nom : "sketchydanie",
+        lien : "https://toyhou.se/sketchydanie"
+    },
+    {
+        nom : "baldursgate",
+        lien : "https://toyhou.se/baldursgate"
+    },
+    {
+        nom : "Tilez",
+        lien : "https://toyhou.se/Tilez"
+    },
+    {
+        nom : "WinterRain",
+        lien : "https://toyhou.se/WinterRain"
+    },
+    {
+        nom : "Toxinlem",
+        lien : "https://toyhou.se/Toxinlem"
+    },
+    {
+        nom : "L_T",
+        lien : "https://toyhou.se/L_T"
+    },
+    {
+        nom : "WaifuBell",
+        lien : "https://toyhou.se/WaifuBell"
+    },
+    {
+        nom : "Borderlinebatty",
+        lien : "https://artfight.net/~Borderlinebatty"
+    },
+    {
+        nom : "TiphVampHeartblood",
+        lien : "https://toyhou.se/TiphVampHeartblood"
+    },
+    {
+        nom : "sirmicothesilly",
+        lien : "https://www.tumblr.com/sirmicothesilly"
+    },
+    {
+        nom : "Kelss",
+        lien : "https://toyhou.se/Kelss"
+    },
+    {
+        nom : "PatouneFR",
+        lien : "https://patounefr.carrd.co/"
+    },
+    {
+        nom : "MadamRynoDM",
+        lien : "https://artfight.net/~MadamRynoDM"
+    },
+    {
+        nom : "EdgyCatWolf",
+        lien : "https://toyhou.se/EdgyCatWolf"
+    },
+    {
+        nom : "Graff",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=277626"
+    },
+    {
+        nom : "sadhuzzey",
+        lien : "https://toyhou.se/sadhuzzey"
+    },
+    {
+        nom : "dhovorei",
+        lien : "https://toyhou.se/dhovorei"
+    },
+    {
+        nom : "Moffie",
+        lien : "https://dappervolk.com/profile/74054"
+    },
+    {
+        nom : "Azulmar",
+        lien : "https://flightrising.com/main.php?p=lair&tab=userpage&id=98098"
+    },
+    {
+        nom : "bullbonez",
+        lien : "https://toyhou.se/bullbonez"
+    },
+    {
+        nom : "xwcaa",
+        lien : "https://instagram.com/xwcaa?igshid=t2wqe2nbzckn"
+    },
+    {
+        nom : "LucentWings",
+        lien : "https://toyhou.se/LucentWings"
+    },
+    {
+        nom : "mochibunni",
+        lien : "https://toyhou.se/mochibunni"
     }
 ]
