@@ -87,6 +87,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ]
     },
 
+    /* BUSTER - GRIMGRIM */
+    {
+        id : "buster-grimgrim",
+        spoiler : false,
+        path : "assets/00_Relations/BusterGrimgrim/",
+        img : [
+            'Sofia221.jpg'
+        ],
+        artist:[
+            'Sofia221'
+        ]
+    },
+
     /* KERME - MÉDIEN */
 
     {
@@ -98,6 +111,98 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ],
         artist:[
             'Iruqua'
+        ]
+    },
+
+    /* MÉDIEN - ZORIGAITZA */
+    {
+        id : "medien-zorigaitza",
+        spoiler : false,
+        path : "assets/00_Relations/MedienZorigaitza/",
+        img : [
+            'DigsnowPupart.png',
+            'fyrenos.png',
+            'newni.png',
+            'newni2.png',
+            'newni3.png',
+            'newni4.png',
+            'newni5.png',
+            'newni6.png',
+            'newni7.png',
+            'newni.jpg',
+            'newni2.jpg',
+            'newni3.jpg',
+            'newni4.jpg',
+            'newni5.jpg',
+            'newni6.jpg',
+            'newni7.jpg',
+            'newni8.jpg',
+            'newni9.jpg',
+            'newni10.jpg',
+            'newni11.jpg',
+            'newni12.jpg',
+            'newni13.jpg',
+            'newni14.jpg',
+            'newni15.jpg',
+            'newni16.jpg',
+            'newni17.jpg',
+            'newni18.jpg',
+            'newni19.jpg',
+            'newni20.jpg',
+            'newni21.jpg',
+            'newni22.jpg',
+            'newni23.jpg',
+            'newni24.jpg',
+            'Vukk.png',
+        ],
+        artist:[
+            'DigsnowPupart',
+            'fyrenos',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'Vukk',
+        ]
+    },
+
+    /* MILO - THOO */
+    {
+        id : "milo-thoo",
+        spoiler : false,
+        path : "assets/00_Relations/MiloThoo/",
+        img : [
+            'baldursgate.png'
+        ],
+        artist:[
+            'baldursgate'
         ]
     },
 

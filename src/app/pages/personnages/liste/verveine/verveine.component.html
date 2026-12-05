@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[1]"></app-popup>
+<app-popup [warningIds]="[1, 2]"></app-popup>
 <app-image img="assets/Verveine/newni2.png" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
@@ -22,34 +22,6 @@
             ]">
         </app-bulletlist>
         <br>
-        <app-flexbox sidePosition="left">
-            <div side>
-                <app-image img="assets/Verveine/newni.png" alt="Référence" artist="Newni"></app-image>
-            </div>
-            <div content>
-                <app-bulletlist titre="FERAL FORM" [items]="[
-                    'Verveine lives in symbiosis with a plant.', 
-                    'Verveine has been blind in one eye since birth.',
-                    'Verveine has no tail.'
-                    ]">
-                </app-bulletlist>
-            </div>
-        </app-flexbox>
-        <app-flexbox sidePosition="left">
-            <div side>
-                <app-image img="assets/Verveine/newni11.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
-            </div>
-            <div content>
-                <app-bulletlist titre="HUMAN FORM (NUDE)" [items]="[
-                    'Verveine lives in symbiosis with a plant looking like Waldsteinia.', 
-                    'Verveine has been blind in one eye since birth.',
-                    'He has freckles on all his body.',
-                    'His hips are large.',
-                    'He has scars on the back of his legs and thighs.'
-                    ]">
-                </app-bulletlist>
-            </div>
-        </app-flexbox>
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Verveine/newni12.png" alt="Référence" artist="Newni"></app-image>
@@ -106,6 +78,34 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Verveine/newni11.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="HUMAN FORM (NUDE)" [items]="[
+                    'Verveine lives in symbiosis with a plant looking like Waldsteinia.', 
+                    'Verveine has been blind in one eye since birth.',
+                    'He has freckles on all his body.',
+                    'His hips are large.',
+                    'He has scars on the back of his legs and thighs.'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Verveine/newni.png" alt="Référence" artist="Newni"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="FERAL FORM" [items]="[
+                    'Verveine lives in symbiosis with a plant.', 
+                    'Verveine has been blind in one eye since birth.',
+                    'Verveine has no tail.'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
     </div>
 
     <div lang-fr>
@@ -127,33 +127,6 @@
             ]">
         </app-bulletlist>
         <br>
-        <app-flexbox sidePosition="left">
-            <div side>
-                <app-image img="assets/Verveine/newni.png" alt="Référence" artist="Newni"></app-image>
-            </div>
-            <div content>
-                <app-bulletlist titre="FORME FÉLINE" [items]="[
-                    'Verveine vit en symbiose avec une plante. Il doit adapter ses vêtements pour la laisser à l\'air libre.',
-                    'Verveine est borgne depuis sa naissance. Il a des taches de rousseur. Verveine n\'a pas de queue, ni sous forme humaine, ni sous forme féline.'
-                    ]">
-                </app-bulletlist>
-            </div>
-        </app-flexbox>
-        <app-flexbox sidePosition="left">
-            <div side>
-                <app-image img="assets/Verveine/newni11.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
-            </div>
-            <div content>
-                <app-bulletlist titre="FORME HUMAINE (NUE)" [items]="[
-                    'Verveine vit en symbiose avec un plante qui ressemble à la Waldsteinie.', 
-                    'Verveine est borgne depuis sa naissance.',
-                    'Il a des taches de rousseur sur l\'ensemble de son corps.',
-                    'Ses hanches sont assez larges.',
-                    'Il a des cicatrices sur l\'arrière de ses jambes et de ses cuisses.'
-                    ]">
-                </app-bulletlist>
-            </div>
-        </app-flexbox>
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Verveine/newni12.png" alt="Référence" artist="Newni"></app-image>
@@ -210,6 +183,33 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Verveine/newni11.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="FORME HUMAINE (NUE)" [items]="[
+                    'Verveine vit en symbiose avec un plante qui ressemble à la Waldsteinie.', 
+                    'Verveine est borgne depuis sa naissance.',
+                    'Il a des taches de rousseur sur l\'ensemble de son corps.',
+                    'Ses hanches sont assez larges.',
+                    'Il a des cicatrices sur l\'arrière de ses jambes et de ses cuisses.'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Verveine/newni.png" alt="Référence" artist="Newni"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="FORME FÉLINE" [items]="[
+                    'Verveine vit en symbiose avec une plante. Il doit adapter ses vêtements pour la laisser à l\'air libre.',
+                    'Verveine est borgne depuis sa naissance. Il a des taches de rousseur. Verveine n\'a pas de queue, ni sous forme humaine, ni sous forme féline.'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
     </div>
 </app-langtab>
 
@@ -221,7 +221,11 @@
 
 
 
-<br><br><br><h1>Galerie</h1>
+<br><br><br><h1>RELATIONS</h1>
+<app-solo-rel char="verveine"></app-solo-rel>
+
+
+<br><br><br><h1>GALERIE</h1>
 <p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>
 <br><h2>Forme féline</h2>
 <app-galerie id="verveine-cat"></app-galerie>

@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { CoreModule } from '../../core/core.module';
 import { MainComponent } from './main/main.component';
 import { RouterModule, Routes } from '@angular/router';
+import { SoloRelComponent } from './solo-rel/solo-rel.component';
 import { SolemeComponent } from './liste/soleme/soleme.component';
 import { TxikiComponent } from './liste/txiki/txiki.component';
 import { LueurComponent } from './liste/lueur/lueur.component';
@@ -72,7 +73,8 @@ const routes: Routes = [
   imports: [
     CommonModule,
     CoreModule,
-    RouterModule.forChild(routes)
+    RouterModule.forChild(routes),
+    SoloRelComponent
   ],
 })
 export class PersonnagesModule {

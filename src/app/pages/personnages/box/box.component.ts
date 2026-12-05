@@ -1,10 +1,10 @@
 import { Component, Input } from '@angular/core';
-import { RouterLink } from '@angular/router'; // <-- Importer RouterLink
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-box',
   standalone: true,
-  imports: [RouterLink], // <-- Ajouter RouterLink ici
+  imports: [RouterLink],
   templateUrl: './box.component.html',
   styleUrl: './box.component.scss'
 })

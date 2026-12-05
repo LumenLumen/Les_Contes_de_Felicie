@@ -15,4 +15,4 @@ export abstract class BasePersonnageComponent implements OnInit, OnDestroy {
         // Restaure la couleur par défaut en quittant la page
         document.body.style.removeProperty('--bg-color');
     }
-}
+} 

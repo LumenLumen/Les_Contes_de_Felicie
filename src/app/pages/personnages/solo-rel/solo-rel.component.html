@@ -1,0 +1,83 @@
+<article class="relation-card" *ngFor="let item of relationOpinions">
+    <!-- Ligne 1 : Icône à gauche | Description + 5 cœurs à droite -->
+    <div class="relation-row relation-row--first" *ngIf="item">
+        <div class="relation-icon-box">
+            <a
+            [routerLink]="['/personnages', item.opinion.targetId]"
+            [attr.aria-label]="'Voir le profil de ' + item.opinion.targetId">
+                <img
+                    [src]="item.images[0]?.src"
+                    [alt]="'Profil de ' + item.opinion.targetId"
+                    width="200"
+                    height="200">
+            </a>
+        </div>
+
+        <div class="speech-bubble speech-bubble--left-tail hearts-on-right">
+            <div class="bubble-scroll">
+                <p class="bubble-text">{{ item.opinion.description }}</p>
+            </div>
+
+            <div
+                class="broken-hearts-column"
+                [attr.aria-label]="'Note : ' + item.opinion.note + ' sur 10'"
+                [title]="item.opinion.note + ' / 10'"
+            >
+                <span
+                class="broken-heart"
+                *ngFor="let state of getHearts(item.opinion.note)"
+                [class.is-broken-full]="state === 'broken-full'"
+                [class.is-intact-full]="state === 'intact-full'"
+                [class.is-empty]="state === 'empty'"
+                [class.is-broken-shape]="isBrokenHeart(item.opinion.note)"
+                aria-hidden="true"
+                >
+                    <svg viewBox="0 0 24 24" class="heart-svg">
+                        <!-- Cœur entier (notes >= 5) -->
+                        <path
+                        *ngIf="!isBrokenHeart(item.opinion.note)"
+                        class="heart-intact"
+                        d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5
+                            2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09
+                            C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5
+                            C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z"
+                        />
+
+                        <!-- Cœur brisé (notes < 5) -->
+                        <g *ngIf="isBrokenHeart(item.opinion.note)">
+                        <path
+                            class="heart-broken-body"
+                            d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5
+                            2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09
+                            C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5
+                            C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z"
+                        />
+                        <polyline
+                            class="heart-crack"
+                            points="12,5.2 10.2,8.5 13.2,11.2 10.5,14.8 12,21.2"
+                        />
+                        </g>
+                    </svg>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Galerie d'images de la relation -->
+    <details class="relation-gallery" *ngIf="item.images.length">
+        <summary>En voir plus ({{item.images.length}} images)</summary>
+
+        <!-- Images non spoilées -->
+        <div class="relation-gallery__images">
+            <app-image
+                *ngFor="let image of item.images"
+                [img]="image.src"
+                [alt]="image.artist"
+                [artist]="image.artist"
+                [spoiler]="image.spoiler"
+                [height]="400"
+            />
+        </div>
+    </details>
+    <br><br><br>
+</article>

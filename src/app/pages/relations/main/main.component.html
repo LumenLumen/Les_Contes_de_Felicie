@@ -30,7 +30,7 @@
             [disabled]="!selectedChar1"
             (change)="applyFilters()"
             >
-            <option value="">— Aucun (1 personnage) —</option>
+            <option value="">— Tous —</option>
             <ng-container *ngFor="let charId of availableCharacters">
                 <option *ngIf="charId !== selectedChar1" [value]="charId">
                 {{ charId }}
@@ -74,7 +74,7 @@
     </fieldset>
 
     <fieldset class="filters-group">
-        <legend>Note (0 à 10)</legend>
+        <legend>Cœurs (0 à 10)</legend>
 
         <div class="filters-row">
         <label class="filter-field">
@@ -113,7 +113,7 @@
             [(ngModel)]="matchAllOpinions"
             (change)="applyFilters()"
         />
-        <span>Exiger que les 2 avis respectent la note min/max</span>
+        <span>Les 2 avis doivent respecter la note min/max.</span>
         </label>
     </fieldset>
 </form>
