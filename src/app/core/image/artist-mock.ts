@@ -536,5 +536,121 @@ export const ARTISTS : Artist[] = [
     {
         nom : "DigsnowPupart",
         lien : "https://toyhou.se/DigsnowPupart"
+    },
+    {
+        nom : "Eyrejae",
+        lien : "https://toyhou.se/Eyrejae"
+    },
+    {
+        nom : "MinaPone",
+        lien : "https://toyhou.se/MinaPone"
+    },
+    {
+        nom : "Senkarii",
+        lien : "https://toyhou.se/Senkarii"
+    },
+    {
+        nom : "himemiyarika",
+        lien : "https://toyhou.se/himemiyarika"
+    },
+    {
+        nom : "mv_jv1",
+        lien : "https://toyhou.se/mv_jv1"
+    },
+    {
+        nom : "Kodo",
+        lien : "https://dappervolk.com/profile/39026"
+    },
+    {
+        nom : "Kierax",
+        lien : "https://toyhou.se/Kierax"
+    },
+    {
+        nom : "Kaetastrophic",
+        lien : "https://toyhou.se/Kaetastrophic"
+    },
+    {
+        nom : "CorundumFang",
+        lien : "https://toyhou.se/CorundumFang"
+    },
+    {
+        nom : "yanderechips",
+        lien : "https://toyhou.se/yanderechips"
+    },
+    {
+        nom : "Skallynx",
+        lien : "https://toyhou.se/Skallynx"
+    },
+    {
+        nom : "lost_my_humanity",
+        lien : "https://toyhou.se/lost_my_humanity"
+    },
+    {
+        nom : "Apriljanesdiary",
+        lien : "https://artfight.net/~apriljanesdiary"
+    },
+    {
+        nom : "Epana",
+        lien : "https://artfight.net/~Epana"
+    },
+    {
+        nom : "NanakoArt",
+        lien : "https://toyhou.se/NanakoArt"
+    },
+    {
+        nom : "paintm0nky",
+        lien : "https://www1.flightrising.com/clan-profile/257639"
+    },
+    {
+        nom : "Seiqyu",
+        lien : "https://toyhou.se/Seiqyu"
+    },
+    {
+        nom : "beartic",
+        lien : "https://toyhou.se/beartic"
+    },
+    {
+        nom : "AsagiriToge",
+        lien : "https://toyhou.se/AsagiriToge"
+    },
+    {
+        nom : "Kaetastrophic",
+        lien : "https://toyhou.se/Kaetastrophic"
+    },
+    {
+        nom : "Benny",
+        lien : "https://gothicat-world.com/forum/memberlist.php?mode=viewprofile&u=44491"
+    },
+    {
+        nom : "Tczmiel",
+        lien : "https://vgen.co/Tczmiel"
+    },
+    {
+        nom : "Astroplxnts",
+        lien : "https://toyhou.se/Astroplxnts"
+    },
+    {
+        nom : "Leigh_3Sky_3",
+        lien : "https://toyhou.se/Leigh_3Sky_3"
+    },
+    {
+        nom : "EveCrystal",
+        lien : "https://toyhou.se/EveCrystal"
+    },
+    {
+        nom : "NCRowan",
+        lien : "https://toyhou.se/NCRowan"
+    },
+    {
+        nom : "shalriy",
+        lien : "https://toyhou.se/shalriy"
+    },
+    {
+        nom : "Toxicc",
+        lien : "https://toyhou.se/Toxicc"
+    },
+    {
+        nom : "bizzaregameguy",
+        lien : "https://toyhou.se/bizzaregameguy"
     }
 ]

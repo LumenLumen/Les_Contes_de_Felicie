@@ -63,7 +63,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'buster',
                 note: 8,
                 description: 'Kerme aime Buster pour son sérieux et sa compréhensivité. Il a le regard de ceux qui travaillent durs pour atteindre leurs objectifs. Il lui est également reconnaissait de s\'être occupé de ses médicaments pour calmer ses syndrômes post-traumatiques et de l\'avoir écouté à ce sujet à l\'occassion. Il admire son professionnalisme.\nKerme considère Buster comme un ami.',
-                iconPath: 'assets/Kerme/newni2.png'
+                iconPath: 'assets/Kerme/Daily/newni2.png'
             },
         ]
     },
@@ -254,7 +254,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'medien',
                 note: 8,
                 description: 'Kerme s\'entend bien avec Médien, qui est toujours plutôt prévenant avec lui. Il essaie de faire attention à lui en retour, mais Médien reste plutôt vague sur sa vie et ne parle pas beaucoup de ses émotions. La tâche est donc peu aisée, mais Kerme aime aussi juste passer du temps en sa compagnie.',
-                iconPath: 'assets/Kerme/newni2.png'
+                iconPath: 'assets/Kerme/Daily/newni2.png'
             },
             {
                 authorId: 'medien',

@@ -167,7 +167,6 @@ export const GALERIES : Galerie[] = [
             "Temere"
         ]
     },
-
     {
         id : "verveine-old-outfit",
         spoiler : false,
@@ -213,6 +212,17 @@ export const GALERIES : Galerie[] = [
             "Unethical_Artist",
         ]
     },
+    {
+        id : "verveine-festive-outfit",
+        spoiler : false,
+        path : "assets/Verveine/FestiveOutfit/",
+        img : [
+            "Tczmiel.png",
+        ],
+        artist : [
+            "Tczmiel",
+        ]
+    },
 
     /* NA */
     {
@@ -235,7 +245,6 @@ export const GALERIES : Galerie[] = [
             "Newni"
         ]
     },
-
     {
         id : "na-item",
         spoiler : false,
@@ -299,6 +308,58 @@ export const GALERIES : Galerie[] = [
             "SoftieTheQuail",
             "Vukk",
 
+        ]
+    },
+
+    /* MILO */
+    {
+        id : "milo-human",
+        spoiler : false,
+        path : "assets/Milo/Humain/",
+        img : [
+            "Alec.png",
+            "fyrenos.png",
+            "missingparcel.png",
+            "Newni.png"
+
+        ],
+        artist : [
+            "Alec",
+            "fyrenos",
+            "missingparcel",
+            "Newni"
+        ]
+    },
+    {
+        id : "milo-cat",
+        spoiler : false,
+        path : "assets/Milo/Chat/",
+        img : [
+            "anactualrat.png",
+            "barntaroo.png",
+            "fyrenos.png",
+            "Holojing.png",
+            "lemon_lemon55.png",
+            "newni.png",
+            "Shrimpgogurt.png",
+            "Sibertooth1.png",
+            "spookiesncream.png",
+            "TappyFox.png",
+            "wormby.png",
+
+        ],
+        artist : [
+            "anactualrat",
+            "barntaroo",
+            "fyrenos",
+            "Holojing",
+            "lemon_lemon55",
+            "newni",
+            "Shrimpgogurt",
+            "Sibertooth1",
+            "spookiesncream",
+            "TappyFox",
+            "wormby",
         ]
     },
 
@@ -387,6 +448,250 @@ export const GALERIES : Galerie[] = [
             "TiphVampHeartblood",
             "WaifuBell",
             "xwcaa"
+        ]
+    },
+
+    /* GRIMGRIM */
+    {
+        id : "grimgrim",
+        spoiler : false,
+        path : "assets/Grimgrim/",
+        img : [
+            "CorundumFang.jpg",
+            "Eyrejae.png",
+            "fyrenos.png",
+            "fyrenos2.png",
+            "fyrenos3.png",
+            "himemiyarika.png",
+            "Kaetastrophic.jpg",
+            "Kierax.png",
+            "Kodo.png",
+            "MadPixelle.webp",
+            "MadPixelle2.webp",
+            "MinaPone.jpg",
+            "mv_jv1.png",
+            "newni.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "newni6.png",
+            "newni7.png",
+            "newni8.png",
+            "newni9.png",
+            "newni10.png",
+            "newni11.png",
+            "newni12.png",
+            "newni13.png",
+            "newni14.png",
+            "newni15.png",
+            "newni16.png",
+            "newni17.png",
+            "newni18.png",
+            "newni19.png",
+            "newni20.png",
+            "Senkarii.png",
+            "sugarcube.png",
+            "TheGreenPlant.png",
+            "yanderechips.png"
+        ],
+        artist : [
+            "CorundumFang",
+            "Eyrejae",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "himemiyarika",
+            "Kaetastrophic",
+            "Kierax",
+            "Kodo",
+            "MadPixelle",
+            "MadPixelle2",
+            "MinaPone",
+            "mv_jv1",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "Senkarii",
+            "sugarcube",
+            "TheGreenPlant",
+            "yanderechips"
+        ]
+    },
+    {
+        id : "grimgrim-spoiler",
+        spoiler : true,
+        path : "assets/Grimgrim/",
+        img : [
+            "newni4.png"
+
+        ],
+        artist : [
+            "Newni"
+        ]
+    },
+
+    /*TXIKI*/
+    {
+        id : "txiki-human",
+        spoiler : false,
+        path : "assets/Txiki/Humain/",
+        img : [
+            "Easy.png",
+            "fyrenos.png",
+            "GiraffewithFreckles.jpg",
+            "newni.png",
+            "newni2.png"
+
+        ],
+        artist : [
+            "Easy",
+            "fyrenos",
+            "GiraffewithFreckles",
+            "newni",
+            "newni"
+        ]
+    },
+    {
+        id : "txiki-equine",
+        spoiler : false,
+        path : "assets/Txiki/Equin/",
+        img : [
+            "Apriljanesdiary.jpg",
+            "Epana.png",
+            "fyrenos.png",
+            "fyrenos.jpg",
+            "fyrenos2.png",
+            "fyrenos3.png",
+            "fyrenos4.png",
+            "fyrenos5.png",
+            "fyrenos6.png",
+            "LokiCuddly.png",
+            "lost_my_humanity.png",
+            "Skallynx.png",
+            "Vukk.png"
+
+        ],
+        artist : [
+            "Apriljanesdiary",
+            "Epana",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "fyrenos",
+            "LokiCuddly",
+            "lost_my_humanity",
+            "Skallynx",
+            "Vukk"
+        ]
+    },
+
+
+    /* KERME */
+    {
+        id : "kerme-daily",
+        spoiler : false,
+        path : "assets/Kerme/Daily/",
+        img : [
+            "fyrenos.png",
+            "miilchka.png",
+            "miilchka2.png",
+            "Necro.png",
+            "newni.jpg",
+            "newni.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "newni6.png",
+            "newni7.png",
+            "newni8.png",
+            "newni9.png",
+            "newni10.png",
+            "newni11.png",
+            "paintm0nky.jpg",
+
+        ],
+        artist : [
+            "fyrenos",
+            "miilchka",
+            "miilchka",
+            "Necro",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "paintm0nky",
+        ]
+    },
+    {
+        id : "kerme-soldier",
+        spoiler : false,
+        path : "assets/Kerme/Soldier/",
+        img : [
+            "AsagiriToge.png",
+            "beartic.png",
+            "Benny.png",
+            "Kaetastrophic.jpg",
+            "miilchka.png",
+            "newni.jpg",
+            "newni.png",
+            "newni2.jpg",
+            "Seiqyu.png",
+            "Vukk.png",
+        ],
+        artist : [
+            "AsagiriToge",
+            "beartic",
+            "Benny",
+            "Kaetastrophic",
+            "miilchka",
+            "newni",
+            "newni",
+            "newni",
+            "Seiqyu",
+            "Vukk",
+        ]
+    },
+    {
+        id : "kerme-spoiler",
+        spoiler : true,
+        path : "assets/Kerme/NSFW/",
+        img : [
+            "miilchka.png",
+            "newni.png"
+        ],
+        artist : [
+            "miilchka",
+            "newni",
         ]
     },
 ]

@@ -8,16 +8,21 @@ export const GALERIES_RELATIONS : Galerie[] = [
         spoiler : false,
         path : "assets/00_Relations/BusterVerveine/",
         img : [
-        'MadPixelle.png',
+        'Astroplxnts.png',
+        'bizzaregameguy.png',
+        'EveCrystal.png',
         'fyrenos.png',
         'fyrenos2.png',
+        'Héléris.png',
+        'Leigh_3Sky_3.png',
         'Lightsky.jpg',
+        'MadPixelle.png',
+        'NCRowan.png',
         'newni.png',
         'newni2.png',
         'newni4.png',
         'newni5.png',
         'newni6.png',
-        'newni7.png',
         'newni8.png',
         'newni9.png',
         'newni10.png',
@@ -30,15 +35,27 @@ export const GALERIES_RELATIONS : Galerie[] = [
         'newni17.png',
         'newni18.png',
         'newni19.png',
+        'shalriy.png',
+        'Toxicc.png'
         ],
         artist:[
-            'MadPixelle', 'fyrenos', 'fyrenos', 'Lightsky',
+            'Astroplxnts',
+            'bizzaregameguy',
+            'EveCrystal',
+            'fyrenos',
+            'fyrenos',
+            'Héléris',
+            'Leigh_3Sky_3',
+            'Lightsky',
+            'MadPixelle',
+            'NCRowan',
             'Newni', 'Newni', 'Newni', 'Newni','Newni', 'Newni',
             'Newni', 'Newni','Newni', 'Newni','Newni', 'Newni',
-            'Newni', 'Newni', 'Newni', 'Newni', 'Newni', 'Newni'
+            'Newni', 'Newni', 'Newni', 'Newni', 'Newni', 
+            'shalriy', 
+            'Toxicc'
         ]
     },
-
     {
         id : "buster-verveine",
         spoiler : true,
@@ -101,7 +118,6 @@ export const GALERIES_RELATIONS : Galerie[] = [
     },
 
     /* KERME - MÉDIEN */
-
     {
         id : "kerme-medien",
         spoiler : false,
@@ -111,6 +127,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ],
         artist:[
             'Iruqua'
+        ]
+    },
+
+    /* GRIMGRIM - VERVEINE */
+    {
+        id : "grimgrim-verveine",
+        spoiler : false,
+        path : "assets/00_Relations/GrimgrimVerveine/",
+        img : [
+            'Halaalbun.jpg'
+        ],
+        artist:[
+            'Halaalbun'
         ]
     },
 

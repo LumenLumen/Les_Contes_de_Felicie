@@ -1,11 +1,11 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[1, 2]"></app-popup>
+<app-popup [warningIds]="[1, 2, 4]"></app-popup>
 <app-image img="assets/Verveine/newni2.png" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
     <div lang-en>
         <app-encadre age="20 years old" size="5.6 ft" 
-            desc="Verveine lives and works at the herbalist shop. He is in a relationship with Buster.">
+            desc="Verveine lives and works at the herbalist shop. His main tasks are the preparation of remedies, and the maintenance and harvesting the plants. He is in a relationship with Buster.">
         </app-encadre>
         <app-bulletlist titre="NOTES" [items]="[
             'Verveine is discreet and reserved. He avoids conflicts as much as possible.', 
@@ -110,7 +110,7 @@
 
     <div lang-fr>
         <app-encadre age="20 ans" size="169 cm" 
-            desc="Verveine vit et travaille à l'herboristerie. Il est en couple avec Buster.">
+            desc="Verveine vit et travaille à l'herboristerie. Ses tâches principales sont la préparation des remèdes, l’entretien et la récolte des simples. Il est en couple avec Buster.">
         </app-encadre>
         <app-bulletlist titre="NOTES" [items]="[
             'Verveine est quelqu\'un de discret et réservé. Il évite au maximum les conflits.', 
@@ -213,11 +213,157 @@
     </div>
 </app-langtab>
 
+
+
+
+
+
+
+
+
+
+
 <br>
 <app-image img="assets/Verveine/newni2.png" alt="header" artist="Newni"></app-image>
 
 <br><br><br>
 <app-charcard id="verveine" image_path="assets/Verveine/Felin/MaRuCatss.png" artist="MaRuCatss"></app-charcard>
+
+
+
+
+
+
+
+
+
+<br><br><br><h1>PERSONNALITÉ</h1>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Verveine/Felin/newni.gif" alt="Newni" artist="Newni"></app-image>
+    </div>
+    <div content>
+        <p>
+            Verveine est un personnage discret et timide. Il a beaucoup de mal à s’imposer face aux autres, même s'il tend à gagner en confiance en lui. Il ne donnera son avis que si on le lui demande ; s’il ne connaît pas son interlocuteur, il aura tendance à aller dans le même sens que lui. Il se plie facilement, même s'il pense autrement. Il souhaite éviter les conflits et les accrochages.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/Verveine/Felin/MadPixelle.jpg" alt="MadPixelle" artist="MadPixelle"></app-image>
+    </div>
+    <div content>
+        <p>
+            Si Verveine est patient et calme aux premiers abords, il est surtout doué pour cacher ses doutes et ses inconforts. Plutôt anxieux, il doute parfois de ses capacités, de sa légitimité, de son droit à une vie tranquille, … il essaie de se faire confiance, mais c’est encore difficile, surtout dans des situations non familières. Il rationalise beaucoup ses émotions, cela lui permet d’avoir un certain contrôle sur ses angoisses.
+            <br><br>
+            Il tend donc à rester dans sa zone de confort autant que possible. Il n’a pas besoin d’être un aventurier pour avoir sa dose de stress ou de doute. Il essaie de minimiser les risques de situation compliquée. Il n’est pas fainéant, loin de lui, il cherche à maximiser son confort et sa tranquillité, des choses très précieuses à ses yeux.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Verveine/OldOutfits/newni7.png" alt="Newni" artist="Newni"></app-image>
+    </div>
+    <div content>
+        <p>
+            Verveine apprécie les activités manuelles : il est le genre à faire son travail dans son coin quand personne ne regarde. Être caché au fond du jardin ou seul dans une remise, c’est son truc. Dans son travail, il est appliqué et méticuleux. Il fait ce qu’il a à faire sans un mot. Il apprécie rendre service, il est plutôt solidaire avec ses collègues.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/Verveine/FestiveOutfit/Tczmiel.png" alt="Tczmiel" artist="Tczmiel"></app-image>
+    </div>
+    <div content>
+        <p>
+            Quand il est en confiance, il peut se montrer jovial, voire faire des petites blagues. C'est rare qu'il soit désinhibé, mais cela lui arrive, auquel cas il se révèle entre un grand rêveur, un peu enfantin, qui aime les blagues capilotractées. Il peut se montrer particulièrement affectueux, ce dont il a plutôt honte en temps normal.
+            <br><br>
+            Il tient très peu l’alcool. Il ne sait pas nager et craint le feu, notamment à cause de sa plante.
+        </p>
+    </div>
+</app-flexbox>
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br><h1>HISTOIRE</h1>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Verveine/Felin/newni4.png" alt="Newni" artist="Newni"></app-image>
+    </div>
+    <div content>
+        <p>
+            Verveine, enfant d’esclaves, est né captif dans une grande et noble maisonnée. Ses premiers souvenirs sont ceux de ses parents, fourbus par le travail, souffrant du manque de soin. Il a évolué dans cet environnement où ceux qui désobéissent sont châtiés sévèrement, où ceux qui travaillent s’usent vite, où il existe deux groupes : les esclaves et ceux qui sont libres. Verveine a donc appris très jeune qu'il ne valait mieux ne pas se faire remarquer : éviter le regard des nobles, ne pas trop en faire pour ne pas recevoir encore plus de travail, en faire assez pour ne pas être puni… rentrer dans le rang. Ses rares erreurs lui coûtèrent des châtiments dont il a encore aujourd'hui des souvenirs très clairs.
+            <br><br>
+            Ses parents moururent jeunes, de fatigue. Cela fut difficile pour Verveine, ils s’étaient toujours soutenus dans les moments difficiles. On lui laissa peu de temps pour pleurer : les ordres des propriétaires et les corvées sempiternelles n’attendent pas. Et si la perte de ses parents le rongeait, bientôt l’idée de mourir jeune et abîmé sans jamais avoir connu autre chose comme eux le terrifia. Il ne voulait pas ça. Mais comment l’éviter ? Et dehors ? Qu'est-ce qui l’attendait ? Et s'il était rattrapé ?
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/00_Relations/BusterVerveine/newni6.png" alt="Newni" artist="Newni"></app-image>
+    </div>
+    <div content>
+        <p>
+            À dix ans, avec l'aide d’un complice, une vieille esclave, il prit la fuite. À l’aide d’un panier, il se laissa flotter sur le fleuve qui passait sur la propriété et dans lequel il s’était si souvent glacé les doigts à laver le linge. Il dériva longtemps. Jusqu'à prendre l’eau. Il s’échoua en urgence sur la rive, manquant de se noyer. Affamé, mouillé et frigorifié, il s’abrita sous un pont. Il n’avait nulle part où aller, personne qui l’attendait. Ce n'était pas vraiment de cette liberté-là dont il avait tant rêvé.
+            <br><br>
+            Finalement, Buster le remarqua et vint lui offrir son aide, un heureux hasard. Si Verveine fut tout d’abord méfiant, il se laissa amadouer par la nourriture et la gentillesse d’un garçon de son âge. Il priait pour ne pas être enfermé de nouveau, utilisé pour le travail. Linja, la grand-mère de Buster, accepta de le recueillir et de le soigner.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Verveine/Felin/Orcah.png" alt="Orcah" artist="Orcah"></app-image>
+    </div>
+    <div content>
+        <p>
+            Dans un premier temps, Verveine, alors très peureux, restait dans son coin. Il parlait peu, s’effaçait à la moindre occasion. Petit à petit, à force d’être sollicité pour jouer, pour passer un moment ensemble, il gagna en confiance. Il devint rapidement ami avec Buster. Il ne sentait ni jugé ni considéré comme un larbin à ses côtés. Verveine devint rapidement un confident et une personne apaisante ; il reçut ainsi la volonté de Buster de reprendre l’herboristerie, d’offrir une retraite tranquille à Linja.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/00_Relations/SileneVerveine/Vukk.png" alt="Vukk" artist="Vukk"></app-image>
+    </div>
+    <div content>
+        <p>
+            C'est dans cette optique qu'à treize ans, il accepta de partir avec un ami apothicaire de Linja pour faire son apprentissage. Il voulait aider Buster, et il se sentait appartenir un peu à cette famille lui aussi. Il voyagea deux ans au côté de Petrol, un herboriste intrépide et excentrique. Si Verveine eut beaucoup de mal à le suivre au début, il s’attacha à ce personnage coloré au grand cœur, un peu idiot parfois, mais qui le protégeait des regards malveillants. Petrol enseigna les plantes et leurs usages à Verveine, mais il le poussa surtout à avoir plus confiance en lui, à oser risquer (avec prudence, bien sûr).
+            <br><br>
+            Durant ce long périple, Verveine rencontra Silène, le félin grincheux. Leur premier contact fût animé puisque Silène défendit Verveine face à un groupe le méprisant pendant que Petrol était parti faire quelques courses. Et finalement, Silène choisit de suivre les deux voyageurs : il n’était pas attendu de toute façon. Lui et Verveine devinrent rapidement de bons amis, avec une parole très libérée entre eux.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Verveine/OldOutfits/DemonsBane.jpg" alt="DemonsBane" artist="DemonsBane"></app-image>
+    </div>
+    <div content>
+        <p>
+            Lorsque Verveine rentra finalement de son périple, la tête pleine de savoir et un nouvel ami à ses côtés, l’herboristerie et l’orphelinat étaient ouverts. Son retour fût allègrement fêté et l’adolescent apporta rapidement sa pierre à l’édifice. Silène, lui, décida de rester auprès de Verveine. Il fut ainsi le principal mentor de Félix dans son apprentissage de l’herbologie et du travail d’apothicaire.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/00_Relations/BusterVerveine/Astroplxnts.png" alt="Astroplxnts" artist="Astroplxnts"></app-image>
+    </div>
+    <div content>
+        <p>
+            Buster lui déclara sa flamme environ un an après son retour. Verveine paniqua pas mal dans un premier temps : avait-il seulement le droit d’aimer cet autre homme venu tout droit de la noblesse quand il était né esclave ? Cette idée ne lui avait jamais laissé le loisir de réfléchir à ses propres sentiments auparavant. Cela lui prit beaucoup de temps pour se questionner, à échanger sur le sujet avec Silène (son confident), avec Buster. Et lorsqu'il eut l’impression d’avoir bien conscience des risques, des contraintes auxquelles il s’exposait, il accepta d’écouter ses sentiments et d’accepter son amour réciproque.
+            <br><br>
+            C'est ainsi qu’aujourd'hui encore, ils vivent leur couple à l'abri des regards. Verveine participe activement à la vie de l'herboristerie et soutient Buster dans ses responsabilités. Il n’a cependant pas envie de s’exposer ou d’avoir son nom sur des papiers officiels. On lui a trop bien appris à ne pas attirer l’attention. Il a déjà suffisamment peur du jour où leur secret sera révélé, car il sait qu'il sera le premier à prendre.
+        </p>
+    </div>
+</app-flexbox>
+
+
 
 
 
@@ -227,6 +373,10 @@
 
 <br><br><br><h1>GALERIE</h1>
 <p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>
+<br><h2>Tenue festive</h2>
+<app-galerie id="verveine-festive-outfit"></app-galerie>
+
+
 <br><h2>Forme féline</h2>
 <app-galerie id="verveine-cat"></app-galerie>
 
@@ -234,7 +384,23 @@
 <app-galerie id="verveine-old-outfit"></app-galerie>
 
 
-<br><br><br><h1>Crédits</h1>
+
+
+
+
+
+<br><br><h1>FOIRE AUX QUESTIONS</h1>
+<p>
+    Tu souhaites poser une question à ce personnage ? Tu peux le faire <a href="https://forms.gle/d4fWtJ5849r9hLkw9">ici</a>. Les questions et réponses seront publiées ci-dessous.
+</p>
+<app-faq-question char="verveine"></app-faq-question>
+
+
+
+
+
+
+<br><br><br><h1>CRÉDITS</h1>
 <p>
     Création du personnage : <a href="https://lumenlumen.github.io/CoinDessin/accueil">Newni</a>.<br>
     Design du personnage : <a href="https://lumenlumen.github.io/CoinDessin/accueil">Newni</a>.
