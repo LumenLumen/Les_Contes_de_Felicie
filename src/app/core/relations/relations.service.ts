@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { Galerie } from '../galerie/galerie.model';
+import { GALERIES_GROUPES } from './galerie-grp-mock'; // adapte le chemin selon ton arborescence
 import { GALERIES_RELATIONS } from './galerie-rel-mock';
 import { RELATIONS } from './relation.mock';
 import { Relation } from './relation.model';
@@ -22,6 +23,11 @@ export interface RelationFilterCriteria {
     matchAllOpinions?: boolean;
 }
 
+export interface GalerieQueryOptions {
+    includeSpoilers?: boolean;
+    includeGroupes?: boolean;
+}
+
 @Injectable({ providedIn: 'root' })
 export class RelationsService {
     getAllRelation(): Relation[] {
@@ -32,16 +38,56 @@ export class RelationsService {
         return GALERIES_RELATIONS;
     }
 
+    getAllGroupGaleries(): Galerie[] {
+        return GALERIES_GROUPES;
+    }
+
+    // Récupère les personages ID
+    private extractCharacterIdsFromGalerieId(galerieId: string): string[] {
+        return galerieId
+            .toLowerCase()
+            .split('-')
+            .map((part) => part.trim())
+            .filter(Boolean);
+    }
+
+    /**
+     * Retourne les galeries de groupe contenant TOUS les personnages indiqués.
+     */
+    getGroupGaleriesContainingCharacters(
+        characterIds: string[],
+        groupGaleries: Galerie[] = GALERIES_GROUPES,
+        options?: { includeSpoilers?: boolean }
+    ): Galerie[] {
+        const includeSpoilers = options?.includeSpoilers ?? true;
+        const normalizedTargets = Array.from(
+            new Set(characterIds.map((id) => id.trim().toLowerCase()).filter(Boolean))
+        );
+
+        if (normalizedTargets.length === 0) {
+            return [];
+        }
+
+        return groupGaleries.filter((galerie) => {
+            if (!includeSpoilers && galerie.spoiler) {
+                return false;
+            }
+            const galleryCharacters = this.extractCharacterIdsFromGalerieId(galerie.id);
+            return normalizedTargets.every((targetId) => galleryCharacters.includes(targetId));
+        });
+    }
+
     getImageCountForRelation(
-    relation: Relation,
-    galeries: Galerie[] = GALERIES_RELATIONS
+        relation: Relation,
+        galeries: Galerie[] = GALERIES_RELATIONS,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
     ): number {
-        return this.getGaleriesForRelation(relation, galeries)
+        return this.getGaleriesForRelation(relation, galeries, { includeGroupes: true }, groupGaleries)
             .reduce((total, galerie) => total + (galerie.img?.length ?? 0), 0);
     }
 
     /**
-     * Récupère la galerie associée à une relation (par correspondance d'id).
+     * Récupère la première galerie associée à une relation (par correspondance d'id).
      */
     getGalerieForRelation(
         relation: Relation,
@@ -50,14 +96,20 @@ export class RelationsService {
         return galeries.find((galerie) => galerie.id === relation.id);
     }
 
+    /**
+     * Récupère les galeries de la relation ainsi que, par défaut, les galeries de groupe
+     * contenant tous les personnages de la relation.
+     */
     getGaleriesForRelation(
         relation: Relation,
         galeries: Galerie[] = GALERIES_RELATIONS,
-        options?: { includeSpoilers?: boolean }
+        options?: GalerieQueryOptions,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
     ): Galerie[] {
         const includeSpoilers = options?.includeSpoilers ?? true;
+        const includeGroupes = options?.includeGroupes ?? true;
 
-        return galeries.filter((galerie) => {
+        const relationGaleries = galeries.filter((galerie) => {
             if (galerie.id !== relation.id) {
                 return false;
             }
@@ -66,24 +118,101 @@ export class RelationsService {
             }
             return true;
         });
+
+        if (!includeGroupes) {
+            return relationGaleries;
+        }
+
+        const matchingGroupGaleries = this.getGroupGaleriesContainingCharacters(
+            relation.characterIds,
+            groupGaleries,
+            { includeSpoilers }
+        );
+
+        return [...relationGaleries, ...matchingGroupGaleries];
     }
 
-    
-
     /**
-     * Retourne les chemins complets des images de la galerie liée à la relation.
+     * Récupère toutes les galeries (relations et/ou groupes) contenant un personnage donné.
      */
-    getImagePathsForRelation(
-        relation: Relation,
-        galeries: Galerie[] = GALERIES_RELATIONS
-    ): string[] {
-        const galerie = this.getGalerieForRelation(relation, galeries);
-        if (!galerie?.img?.length) {
+    getGaleriesByCharacter(
+        characterId: string,
+        options?: GalerieQueryOptions,
+        relationGaleries: Galerie[] = GALERIES_RELATIONS,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
+    ): Galerie[] {
+        const targetId = characterId.trim().toLowerCase();
+        if (!targetId) {
             return [];
         }
 
-        const basePath = galerie.path ?? '';
-        return galerie.img.map((fileName) => `${basePath}${fileName}`);
+        const includeSpoilers = options?.includeSpoilers ?? true;
+        const includeGroupes = options?.includeGroupes ?? true;
+
+        const matchedRelationGaleries = relationGaleries.filter((galerie) => {
+            if (!includeSpoilers && galerie.spoiler) {
+                return false;
+            }
+            return this.extractCharacterIdsFromGalerieId(galerie.id).includes(targetId);
+        });
+
+        if (!includeGroupes) {
+            return matchedRelationGaleries;
+        }
+
+        const matchedGroupGaleries = this.getGroupGaleriesContainingCharacters(
+            [targetId],
+            groupGaleries,
+            { includeSpoilers }
+        );
+
+        return [...matchedRelationGaleries, ...matchedGroupGaleries];
+    }
+
+    /**
+     * Retourne les chemins complets des images de toutes les galeries associées à la relation
+     * (galeries de relation + galeries de groupe correspondantes).
+     */
+    getImagePathsForRelation(
+        relation: Relation,
+        galeries: Galerie[] = GALERIES_RELATIONS,
+        options?: GalerieQueryOptions,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
+    ): string[] {
+        const targetGaleries = this.getGaleriesForRelation(relation, galeries, options, groupGaleries);
+
+        return targetGaleries.flatMap((galerie) => {
+            if (!galerie?.img?.length) {
+                return [];
+            }
+            const basePath = galerie.path ?? '';
+            return galerie.img.map((fileName) => `${basePath}${fileName}`);
+        });
+    }
+
+    /**
+     * Retourne les chemins complets des images (relations et/ou groupes) contenant un personnage.
+     */
+    getImagePathsByCharacter(
+        characterId: string,
+        options?: GalerieQueryOptions,
+        relationGaleries: Galerie[] = GALERIES_RELATIONS,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
+    ): string[] {
+        const targetGaleries = this.getGaleriesByCharacter(
+            characterId,
+            options,
+            relationGaleries,
+            groupGaleries
+        );
+
+        return targetGaleries.flatMap((galerie) => {
+            if (!galerie?.img?.length) {
+                return [];
+            }
+            const basePath = galerie.path ?? '';
+            return galerie.img.map((fileName) => `${basePath}${fileName}`);
+        });
     }
 
     /**
@@ -98,35 +227,40 @@ export class RelationsService {
             return relations;
         }
 
-        // Cas 1 : un seul personnage -> toute relation où il apparaît
-        if (cleanedIds.length === 1) {
-            const targetId = cleanedIds[0];
-            return relations.filter((relation) => relation.characterIds.includes(targetId));
+        const normalizedIds = Array.from(new Set(cleanedIds.map((id) => id.toLowerCase())));
+
+        if (normalizedIds.length === 1) {
+            const targetId = normalizedIds[0];
+            return relations.filter((relation) =>
+                relation.characterIds.map((id) => id.toLowerCase()).includes(targetId)
+            );
         }
 
-        // Cas 2 : deux personnages ou plus -> relation contenant tous les IDs demandés (sans doublon)
-        const uniqueTargetIds = Array.from(new Set(cleanedIds));
         return relations.filter((relation) => {
-            if (uniqueTargetIds.length === 2 && relation.characterIds.length === 2) {
-                return uniqueTargetIds.every((id) => relation.characterIds.includes(id));
-            }
-            return uniqueTargetIds.every((id) => relation.characterIds.includes(id));
+            const relIds = relation.characterIds.map((id) => id.toLowerCase());
+            return normalizedIds.every((id) => relIds.includes(id));
         });
     }
 
     /**
-     * Filtre selon le nombre d'images présentes dans la galerie associée (`galerie.img`).
+     * Filtre selon le nombre d'images présentes dans les galeries associées.
      */
     filterByImageCount(
-        options: { min?: number; max?: number },
+        options: { min?: number; max?: number; includeGroupes?: boolean },
         relations: Relation[] = RELATIONS,
-        galeries: Galerie[] = GALERIES_RELATIONS
+        galeries: Galerie[] = GALERIES_RELATIONS,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
     ): Relation[] {
-        const { min, max } = options;
+        const { min, max, includeGroupes = true } = options;
 
         return relations.filter((relation) => {
-            const galerie = this.getGaleriesForRelation(relation, galeries);
-            const count = galerie.reduce(
+            const matchingGaleries = this.getGaleriesForRelation(
+                relation,
+                galeries,
+                { includeGroupes },
+                groupGaleries
+            );
+            const count = matchingGaleries.reduce(
                 (total, gal) => total + (gal.img?.length ?? 0),
                 0
             );
@@ -183,7 +317,8 @@ export class RelationsService {
     filterRelations(
         criteria: RelationFilterCriteria,
         relations: Relation[] = RELATIONS,
-        galeries: Galerie[] = GALERIES_RELATIONS
+        galeries: Galerie[] = GALERIES_RELATIONS,
+        groupGaleries: Galerie[] = GALERIES_GROUPES
     ): Relation[] {
         let result = [...relations];
 
@@ -195,7 +330,8 @@ export class RelationsService {
             result = this.filterByImageCount(
                 { min: criteria.minImages, max: criteria.maxImages },
                 result,
-                galeries
+                galeries,
+                groupGaleries
             );
         }
 

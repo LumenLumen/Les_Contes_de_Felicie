@@ -104,6 +104,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ]
     },
 
+    /* BUSTER - KAOSA */
+    {
+        id : "buster-kaosa",
+        spoiler : false,
+        path : "assets/00_Relations/BusterKaosa/",
+        img : [
+            'Dusky_the_cool_wolf.jpg'
+        ],
+        artist:[
+            'Dusky_the_cool_wolf'
+        ]
+    },
+
     /* BUSTER - GRIMGRIM */
     {
         id : "buster-grimgrim",
@@ -140,6 +153,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ],
         artist:[
             'Halaalbun'
+        ]
+    },
+
+    /* MEDIEN - VERVEINE */
+    {
+        id : "medien-verveine",
+        spoiler : false,
+        path : "assets/00_Relations/MedienVerveine/",
+        img : [
+            'newni.png'
+        ],
+        artist:[
+            'newni'
         ]
     },
 

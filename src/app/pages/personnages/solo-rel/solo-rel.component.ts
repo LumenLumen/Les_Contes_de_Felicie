@@ -23,6 +23,7 @@ interface RelationOpinionView {
   opinion: RelationUnique;
   galeries: Galerie[];
   images: RelationGalleryItem[];
+  randomImage?: RelationGalleryItem;
 }
 
 @Component({
@@ -43,22 +44,28 @@ export class SoloRelComponent implements OnInit {
 
   constructor(private relationsService: RelationsService) {}
 
-  
   ngOnInit(): void {
     this.relationOpinions = this.relationsService
       .getAllRelation()
       .flatMap((relation) =>
         relation.opinions
           .filter((opinion) => opinion.authorId === this.char)
-          .map((opinion) => ({
-            relation,
-            opinion,
-            galeries: this.relationsService.getGaleriesForRelation(
+          .map((opinion) => {
+            const images = this.loadRelationGaleries(relation);
+            const imagesWithoutSpoilers = images.filter((image) => !image.spoiler);
+
+            return {
               relation,
-              this.galeries
-            ),
-            images: this.loadRelationGaleries(relation),
-          }))
+              opinion,
+              galeries: this.relationsService.getGaleriesForRelation(relation, this.galeries),
+              images,
+              randomImage: imagesWithoutSpoilers.length
+                ? imagesWithoutSpoilers[
+                    Math.floor(Math.random() * imagesWithoutSpoilers.length)
+                  ]
+                : undefined,
+            };
+          })
       );
   }
 

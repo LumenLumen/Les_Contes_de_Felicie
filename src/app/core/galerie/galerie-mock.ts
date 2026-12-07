@@ -23,6 +23,7 @@ export const GALERIES : Galerie[] = [
             "Katerinalovefox.jpg",
             "la_fille_au_pogona38.jpg",
             "LokiCuddly.png",
+            "LokiCuddly2.png",
             "MadPixelle.gif",
             "MadPixelle.png",
             "MadPixelle2.png",
@@ -68,6 +69,7 @@ export const GALERIES : Galerie[] = [
             "JestersHouse",
             "Katerinalovefox",
             "la_fille_au_pogona38",
+            "LokiCuddly",
             "LokiCuddly",
             "MadPixelle",
             "MadPixelle",
@@ -221,6 +223,17 @@ export const GALERIES : Galerie[] = [
         ],
         artist : [
             "Tczmiel",
+        ]
+    },
+    {
+        id : "verveine-daily",
+        spoiler : false,
+        path : "assets/Verveine/Daily/",
+        img : [
+            "pincushiionz.png",
+        ],
+        artist : [
+            "pincushiionz",
         ]
     },
 
@@ -692,6 +705,141 @@ export const GALERIES : Galerie[] = [
         artist : [
             "miilchka",
             "newni",
+        ]
+    },
+
+    /* MEDIEN */
+        {
+        id : "medien-dragon",
+        spoiler : false,
+        path : "assets/Medien/Dragon/",
+        img : [
+            "Alix.png",
+            "BialaStrzala.gif",
+            "Chaotonix.png",
+            "fyrenos.png",
+            "Koav.png",
+            "LokiCuddly.png",
+            "newni.jpg",
+            "newni.gif",
+            "newni2.jpg",
+            "newni3.jpg",
+            "newni4.jpg",
+            "newni5.jpg",
+            "newni6.jpg",
+            "onchao7.png",
+            "PatouneFR.png",
+            "RampWave.png",
+            "Seashell21.jpg",
+            "Victili.png",
+            "Vukk.gif"
+        ],
+        artist : [
+            "Alix",
+            "BialaStrzala",
+            "Chaotonix",
+            "fyrenos",
+            "Koav",
+            "LokiCuddly",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "onchao7",
+            "PatouneFR",
+            "RampWave",
+            "Seashell21",
+            "Victili",
+            "Vukk"
+        ]
+    },
+    {
+        id : "medien-teacher",
+        spoiler : false,
+        path : "assets/Medien/TeacherOutfit/",
+        img : [
+            "todayisdeadinside.png"
+
+        ],
+        artist : [
+            "todayisdeadinside"
+        ]
+    },
+    {
+        id : "medien-craftman",
+        spoiler : false,
+        path : "assets/Medien/CraftmanOutfit/",
+        img : [
+            "500LittleGuitars.png",
+            "Alix.png",
+            "Astroplxnts.png",
+            "Funzo.jpg",
+            "newni.gif",
+            "newni.jpg",
+            "newni2.jpg",
+            "newni3.jpg",
+            "newni4.jpg",
+            "newni5.jpg",
+            "newni6.jpg",
+            "newni7.jpg",
+            "newni8.jpg",
+            "newni9.jpg",
+            "newni10.jpg",
+            "newni11.jpg",
+            "newni12.jpg",
+            "newni13.jpg",
+            "newni14.jpg",
+            "newni15.jpg",
+            "newni.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "newni6.png",
+            "newni7.png",
+            "newni8.png",
+            "Pinktubie.png",
+            "Seiqyu.png",
+            "WxW.png",
+            "YYGemini.png"
+
+        ],
+        artist : [
+            "500LittleGuitars",
+            "Alix",
+            "Astroplxnts",
+            "Funzo",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "newni",
+            "Pinktubie",
+            "Seiqyu",
+            "WxW",
+            "YYGemini"
         ]
     },
 ]

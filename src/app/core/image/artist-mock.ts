@@ -652,5 +652,57 @@ export const ARTISTS : Artist[] = [
     {
         nom : "bizzaregameguy",
         lien : "https://toyhou.se/bizzaregameguy"
+    },
+    {
+        nom : "Pinktubie",
+        lien : "https://linktr.ee/pinktubie"
+    },
+    {
+        nom : "500LittleGuitars",
+        lien : "https://toyhou.se/500LittleGuitars"
+    },
+    {
+        nom : "WxW",
+        lien : "https://toyhou.se/WxW"
+    },
+    {
+        nom : "onchao7",
+        lien : "https://www.instagram.com/onchao7/"
+    },
+    {
+        nom : "Victili",
+        lien : "https://discord.com/users/697187254468214814"
+    },
+    {
+        nom : "BialaStrzala",
+        lien : "https://toyhou.se/BialaStrzala"
+    },
+    {
+        nom : "Koav",
+        lien : "https://toyhou.se/Koav"
+    },
+    {
+        nom : "Seashell21",
+        lien : "https://artfight.net/~Seashell21"
+    },
+    {
+        nom : "RampWave",
+        lien : "https://artfight.net/~RampWave"
+    },
+    {
+        nom : "Chaotonix",
+        lien : "https://toyhou.se/Chaotonix"
+    },
+    {
+        nom : "TheoxSora",
+        lien : "https://toyhou.se/TheoxSora"
+    },
+    {
+        nom : "Dusky_the_cool_wolf",
+        lien : "https://toyhou.se/Dusky_the_cool_wolf"
+    },
+    {
+        nom : "pincushiionz",
+        lien : "https://vgen.co/pincushiionz"
     }
 ]

@@ -5,15 +5,22 @@
             <a
             [routerLink]="['/personnages', item.opinion.targetId]"
             [attr.aria-label]="'Voir le profil de ' + item.opinion.targetId">
-                <img
-                    [src]="item.images[0]?.src"
+                <app-image
+                    img={{item.randomImage?.src}}
                     [alt]="'Profil de ' + item.opinion.targetId"
+                    artist={{item.randomImage?.artist}}
                     width="200"
-                    height="200">
+                    height="200"/>
             </a>
         </div>
 
         <div class="speech-bubble speech-bubble--left-tail hearts-on-right">
+            <div class="char-name">
+                <a [routerLink]="['/personnages', item.opinion.targetId]">
+                    <p> {{item.opinion.targetId}} </p>
+                </a>
+            </div>
+
             <div class="bubble-scroll">
                 <p class="bubble-text">{{ item.opinion.description }}</p>
             </div>

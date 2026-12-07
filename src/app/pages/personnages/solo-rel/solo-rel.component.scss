@@ -175,7 +175,28 @@ $mobile-breakpoint: 768px;
 }
 
 .relation-gallery__images app-image {
-    flex: 0 0 200px;
+    flex: 0 0 auto;
+    max-width: none;
+}
+
+.char-name{
+    position: absolute;
+    top: -40px;
+    right : 10px;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+}
+.char-name p{
+    color: var(--main-color);
+    text-shadow: 0px 0px 4px var(--secondary-color);
+    text-transform: full-width;
+    background-color: var(--bg-color);
+}
+a {
+    text-decoration: none;
 }
 
 // Vue mobile : icônes et descriptions les unes au-dessus des autres

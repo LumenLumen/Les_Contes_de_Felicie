@@ -12,6 +12,7 @@
     max-width: 100%;
 
     &.has-custom-size {
+        width: max-content;
         max-width: none;
     }
 }

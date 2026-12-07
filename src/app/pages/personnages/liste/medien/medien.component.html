@@ -152,9 +152,9 @@
                 <app-image img="assets/Medien/newni4.png" alt="Référence" artist="Newni"></app-image>
             </div>
             <div content>
-                <app-bulletlist titre="CRAFTMAN OUTFIT" [items]="[
-                    'He was wearing this ouftit when he was a shoemaker. He still wears from time to time when he is showing some manual works to the children of the orphanage.',
-                    'You can add some dust or scratches to his outfit.'
+                <app-bulletlist titre="TENUE D'ARTISAN" [items]="[
+                    'Il portait cette tenue lorsqu\'il était cordonnier. Il la porte encore de temps en temps quand il a des trvaaux manuels à réaliser.',
+                    'Vous pouvez ajouter de la poussière ou des accrocs à sa tenue.'
                     ]">
                 </app-bulletlist>
             </div>
@@ -166,13 +166,99 @@
 <app-image img="assets/Medien/YYGemini.png" alt="header" artist="YYGemini"></app-image>
 
 <br><br><br>
-<app-charcard id="medien" image_path="assets/Medien/todayisdeadinside.png" artist="todayisdeadinside"></app-charcard>
+<app-charcard id="medien" image_path="assets/Medien/TeacherOutfit/todayisdeadinside.png" artist="todayisdeadinside"></app-charcard>
+
+
+
+
+
+
+<br><br><br><h1>PERSONNALITÉ</h1>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Medien/Dragon/BialaStrzala.gif" alt="BialaStrzala" artist="BialaStrzala"></app-image>
+    </div>
+    <div content>
+        <p>
+            Médien est quelqu’un d’expressif qui a tendance à ne pas parler de sa vie ou de ses émotions. Il garde beaucoup de choses pour lui, par peur de se trahir ou de blesser les autres. Il est souvent très frileux quand il parle de lui, en dit toujours le moins possible. Il faut le cuisiner longuement pour avoir des informations ou même savoir ce qui le tracasse. Parfois, il se sentira acculé par les questions avant même d’avoir donné la moindre réponse.
+            <br><br>
+            Son désir le plus cher est de vivre comme un humain lambda, mais sa longévité exceptionnelle est un obstacle. Il change donc parfois d’identité ou d’apparence pour passer un peu plus inaperçu. Il a vu défiler des milliers de vie, connu de nombreuses personnes. Aujourd’hui, il est très conscient que le monde change rapidement, que rien ne dure. Il s’est fait une raison, alors il essaie de profiter un maximum de ses amis, aussi éphémères soient-ils dans son existence.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/Medien/CraftmanOutfit/Astroplxnts.png" alt="Astroplxnts" artist="Astroplxnts"></app-image>
+    </div>
+    <div content>
+        <p>
+            Il est facilement anxieux, il prend les responsabilités très à cœur. Généralement, il calme son stress en fumant. C’est un consommateur occasionnel. Il ne boit pas d’alcool, il est incapable de le digérer et cela peut le rendre malade. Il cache généralement son anxiété derrière un visage blasé et tend à expédier rapidement les conversations. C’est sa stratégie d’évitement.
+            <br><br>
+            Il est plutôt sensible au froid et aux microbes. Il passe souvent une partie de l’hiver au lit, cloué par la maladie. Il déteste toujours autant ça et vit souvent caché sous des couches de vêtements quand il fait frisquet et évite les contacts avec les autres humains s’il le peut (sans vivre comme un ermite, loin de là).
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="left">
+    <div side>
+        <app-image img="assets/Medien/CraftmanOutfit/Pinktubie.png" alt="Pinktubie" artist="Pinktubie"></app-image>
+    </div>
+    <div content>
+        <p>
+            Médien est une personne plutôt sociable, il aime la compagnie et partager des moments avec ceux qu’il aime. Il a également besoin de moment seul pour se reposer : les dragons sont une espèce solitaire et parfois, son corps et son esprit lui rappellent ce qu’il est vraiment. Il essaie d’éviter les journées trop pleines et aime avoir des petites habitudes.
+            <br><br>
+            Il est doué dans beaucoup de domaines : sa longue vie lui a permis d’apprendre de nombreux métiers et d’acquérir des savoirs divers. Son entourage le considère donc comme très cultivé. Médien essaie parfois de baisser son niveau pour ne pas paraître trop louche, mais son envie de partager prend souvent le dessus. Il aime beaucoup expliquer des choses nouvelles aux autres. Il apprécie également débattre ou simplement écouter les opinions des autres quand il a le temps et l’énergie.
+        </p>
+    </div>
+</app-flexbox>
+<app-flexbox sidePosition="right">
+    <div side>
+        <app-image img="assets/Medien/CraftmanOutfit/newni.png" alt="newni" artist="newni"></app-image>
+    </div>
+    <div content>
+        <p>
+            Il déteste être touché. Les contacts physiques, c’est pas trop son truc, surtout quand il ne s’y attend pas. Il ne les initie que si c’est nécessaire ou qu’il en a envie, mais c’est rare. S’il est surpris ou tendu, il peut avoir des réactions brusques ou excessives pour se défendre.
+        </p>
+    </div>
+</app-flexbox>
+
+
+
+
+
 
 
 <br><br><br><h1>RELATIONS</h1>
 <app-solo-rel char="medien"></app-solo-rel>
 
-<br><h1>Crédits</h1>
+
+
+
+
+<br><br><br><h1>GALERIE</h1>
+<p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>
+<br><h2>Tenue de professeur</h2>
+<app-galerie id="medien-teacher"></app-galerie>
+<br><h2>Tenue d'artisan</h2>
+<app-galerie id="medien-craftman"></app-galerie>
+<br><h2>Forme originelle</h2>
+<app-galerie id="medien-dragon"></app-galerie>
+
+
+
+
+
+<br><br><h1>FOIRE AUX QUESTIONS</h1>
+<p>
+    Tu souhaites poser une question à ce personnage ? Tu peux le faire <a href="https://forms.gle/d4fWtJ5849r9hLkw9">ici</a>. Les questions et réponses seront publiées ci-dessous.
+</p>
+<app-faq-question char="kerme"></app-faq-question>
+
+
+
+
+
+
+<br><h1>CRÉDITS</h1>
 <p>
     Création du personnage : <a href="https://lumenlumen.github.io/CoinDessin/accueil">Newni</a>.<br>
     Design du personnage : <a href="https://lumenlumen.github.io/CoinDessin/accueil">Newni</a>.
