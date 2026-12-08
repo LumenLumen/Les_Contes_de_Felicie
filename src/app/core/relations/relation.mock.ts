@@ -310,6 +310,28 @@ export const RELATIONS: Relation[] = [
         ]
     },
 
+    /* MÉDIEN - THOO*/
+    {
+        id: 'medien-thoo',
+        characterIds: ['medien', 'thoo'],
+        opinions: [
+            {
+                authorId: 'medien',
+                targetId: 'thoo',
+                note: 8,
+                description: 'Médien tient beaucoup à Thoo, même si elle a pu lui rendre la vie difficile et se montrer irrespectueuse avec lui. Ils ne sont pas faits pour s\'entendre, mais les circonstances les ont poussés à cohabiter et à collaborer, et Médien s\'est attaché. Oui, parfois leurs discussions sont houleuses et ils ne se comprennent pas toujours, mais ils savent qu\'ils ont besoin l\'un de l\'autre. Leur relation est plus apaisée qu\'à une époque.',
+                iconPath: 'assets/Medien/CraftmanOutfit/Seiqyu.png'
+            },
+            {
+                authorId: 'thoo',
+                targetId: 'medien',
+                note: 8.5,
+                description: 'Médien a accueilli Thoo chez lui pendant plusieurs saisons, après l\'avoir sauvé de braconiers. Cette cohabitation s\'est vite avérée épuisante et difficile entre le vécu traumatisant de Thoo, sa méconnaissance de la vie humaine et ses remarques désobligeantes envers Médien. Ce dernier a préféré l\'envoyer à l\'orphelinat où l\'on pourrait mieux s\'occuper d\'elle. Cela lui a donné le sentiment d\'être abandonnée pendant un long moment et l\'a réellement détesté pour ça. Leur relation s\'est apaisé avec le temps et Médien veille encore sur Thoo aujourd’hui en tant que personnel de l\'orphelinat. Si Thoo est toujours incapable de comprendre comment il fait pour vivre depuis si longtemps au milieu des humains, il n’en reste pas moins une personne de confiance à ses yeux. Il est devenu une sorte de modèle, même si elle a bien conscience qu\'il a des limites.',
+                iconPath: 'assets/Thoo/11yo/newni2.gif'
+            },
+        ]
+    },
+
     /* PIGNÉ - THOO*/
     {
         id: 'pigne-thoo',

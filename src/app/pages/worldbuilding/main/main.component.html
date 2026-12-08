@@ -6,35 +6,140 @@
 
     <h2>Table des matières</h2>
     <ul>
-        <li><a href="#geographie">Terres et paysages</a></li>
-        <ul>
-            <li><a href="#continent">Carte du continent</a></li>
-            <li><a href="#pays">Pays</a></li>
+        <li>
+            <a [routerLink]="[]" fragment="geographie">Terres et paysages</a>
             <ul>
-                <li><a href="#felicie">Félicie</a></li>
-                <li><a href="#maumi">Ma Umi</a></li>
-                <li><a href="#kwae">Kwae</a></li>
-                <li><a href="#nenan">Nenan</a></li>
-                <li><a href="#wicii">Wicii</a></li>
+                <li><a [routerLink]="[]" fragment="continent">Carte du continent</a></li>
+                <li>
+                    <a [routerLink]="[]" fragment="pays">Pays</a>
+                    <ul>
+                        <li><a [routerLink]="[]" fragment="felicie">Félicie</a></li>
+                        <li><a [routerLink]="[]" fragment="maumi">Ma Umi</a></li>
+                        <li><a [routerLink]="[]" fragment="kwae">Kwae</a></li>
+                        <li><a [routerLink]="[]" fragment="nenan">Nenan</a></li>
+                        <li><a [routerLink]="[]" fragment="wicii">Wicii</a></li>
+                    </ul>
+                </li>
             </ul>
-        </ul>
-        <li><a href="#politique">Politique</a></li>
-        <ul>
-            <li><a href="#regime">Régime en place</a></li>
+        </li>
+        <li>
+            <a [routerLink]="[]" fragment="politique">Politique</a>
             <ul>
-                <li><a href="#histoirepol">Histoire politique</a></li>
-                <li><a href="#systpol">Système politique</a></li>
-                <li><a href="#polcourante">Politique courante</a></li>
+                <li>
+                    <a [routerLink]="[]" fragment="regime">Régime en place</a>
+                    <ul>
+                        <li><a [routerLink]="[]" fragment="histoirepol">Histoire politique</a></li>
+                        <li><a [routerLink]="[]" fragment="systpol">Système politique</a></li>
+                        <li><a [routerLink]="[]" fragment="polcourante">Politique courante</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a [routerLink]="[]" fragment="justice">Système judiciaire</a>
+                    <ul>
+                        <li><a [routerLink]="[]" fragment="jugements">Jugements</a></li>
+                        <li><a [routerLink]="[]" fragment="sanctions">Sanctions</a></li>
+                    </ul>
+                </li>
+                <li><a [routerLink]="[]" fragment="guerre">Puissance militaire</a></li>
+                <li><a [routerLink]="[]" fragment="politiqueetrangere">Politique étrangère</a></li>
             </ul>
-            <li><a href="#justice">Système judiciaire</a></li>
+        </li>
+        <li>
+            <a [routerLink]="[]" fragment="peuples">Culture et société</a>
             <ul>
-                <li><a href="#jugements">Jugements</a></li>
-                <li><a href="#sanctions">Sanctions</a></li>
+                <li><a [routerLink]="[]" fragment="genres">Genres</a></li>
             </ul>
-            <li><a href="#guerre">Puissance militaire</a></li>
-            <li><a href="#politiqueetrangere">Politique étrangère</a></li>
-        </ul>
-        <li><a href="#peuples">Culture et société</a></li>
-        <li><a href="#magie">Magie et sciences</a></li>
+        </li>
+        <li><a [routerLink]="[]" fragment="magie">Magie et sciences</a></li>
     </ul>
+
+
+
+
+
+
+
+    <br><br><h1 id="peuples">Culture et société</h1>
+    <p>
+        Cette partie traite spécifiquement du pays de Félicie.
+    </p>
+
+    <br><h2 id="genres">Genres</h2>
+
+    <p>Félicie compte quatre genres dont les pronoms et accords sont décrits ci-dessous. On pratique <a href="https://fr.wikipedia.org/wiki/R%C3%A8gle_de_proximit%C3%A9">l'accord de proximité</a>.</p>
+    <table>
+        <tr>
+            <th>Genre</th>
+            <th>Pronom</th>
+            <th>Accords</th>
+        </tr>
+        <tr>
+            <td>Homme</td>
+            <td>il</td>
+            <td>Masculin</td>
+        </tr>
+        <tr>
+            <td>Femme</td>
+            <td>elle</td>
+            <td>Féminin</td>
+        </tr>
+        <tr>
+            <td>Amme</td>
+            <td>al</td>
+            <td>Choix individuel</td>
+        </tr>
+        <tr>
+            <td>Inconnu</td>
+            <td>ol</td>
+            <td>Choix individuel</td>
+        </tr>
+    </table>
+    
+    <br>
+    <p>
+        Les <strong>hommes</strong> sont généralement perçu comme des personnes taciturnes et refermés qui ont du mal à exprimer leurs sentiments. Il est assez mal vu à Félicie qu'un homme ait plusieurs partenaires.<br>Bien que tous les métiers soient occupés par tous les genres, on observe une prédominance d'hommes dans les métiers politiques et comptables.
+    </p>
+    <br>
+    <p>
+        Les <strong>femmes</strong> se doivent d'être des personnes solaires et assurées. La société félicienne étant matriarche, elles occupent une place importante dans les communautés locales. Elles indiquent la voie à suivre et portent la volonté du groupe.<br>Bien que tous les métiers soient occupées par tous les genres, on observe une prédominance de femmes dans les métiers artistiques.
+    </p>
+    <br>
+    <p>
+        Les <strong>ammes</strong> sont la minorité à Félicie mais leur rôle n'est pas moins perçu important. Als sont principalement présents dans l'éducation et les rôles spirituels. On attend d'elleux une écoute et une sensibilité qui leur permettent de communiquer avec les vivants et parfois avec les défunts. Leur mission est de transmettre.
+    </p>
+    <br>
+    <p>
+        <strong>Celleux dont on ne connait pas le genre</strong> ou qui <strong>ne souhaitent pas se définir</strong> sont rares. Cette catégorie regroupe surtout les enfants intersexes à qui on accorde le temps de leur majorité pour choisir. Celleux qui ne souhaitent pas rentrer dans un genre à l'âge adulte sont généralement mal vu·e·s voire exclu·e·s.
+    </p>
+    <br><br>
+    <p>
+        Les enfants sont assignées à un genre selon leurs caractéristiques sexuelles à la naissance ou selon la volonté des parents. Puis, ils sont libres de changer de genre jusqu'à leur majorité (seize ans). Au-delà, la société accepte moins bien les changements.
+        <br><br>
+        S'il est très mal vu de refuser un changement de genre à un enfant, il arrive que certaines communautés le décourage car ils ont d'autres plans pour l'individu (par exemple en faire un prêtre). Ainsi, il n'est pas rare que l'éducation soit genrée.
+        <br><br>
+        Affirmer son genre est une étape de passage à l'âge adulte car cela permet de confirmer son identité et son rôle vis-à-vis de la société.
+    </p>
+
+
+
+
+
+
+
+
+
+
+
+    <br><br><h1 id="magie">Magie et sciences</h1>
+    <br><h2>Magie</h2>
+    <p>
+        La magie est un phénomène assez mal compris de manière générale. Peu valorisée à Félicie, elle est souvent décrite comme une capacité individuelle à briser les lois de l'univers. En ce sens, les individus utilisant la magie peuvent être craints ou rejetés.<br><br>Elle est beaucoup acceptée et étudiée dans d'autres pays.
+    </p>
+    <br><h2>Sorcellerie & Sciences</h2>
+    <p>
+        La sorcellerie est confondue avec la science à Félicie. Ces deux mots désignent tous les deux les phénomènes naturelles observables et reproductibles. Ainsi, celleux qui étudient ces phénomènes sont appelés les sorcier·ère·s.
+        <br><br>
+        Les lois de cet univers sont un peu différentes du nôtre. Si la gravité s'applique toujours, il est également fait connu qu'accrocher une clochette à une branche de sapin par un fil rouge aide à retrouver son chemin.
+    </p>
+    
 </main>

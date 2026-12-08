@@ -25,5 +25,10 @@ export const WARNS : Warn[] = [
         id : 5,
         libelle : "La fiche de ce personnage mentionne ses traumatismes liés à son passé de soldat.",
         label : "This character's profiles mentions their traumas due to their past as a soldier."
-    }
+    },
+    {
+        id : 6,
+        libelle : "Image contenant du sang masquée",
+        label : "Spoilered pictures with blood"
+    },
 ]

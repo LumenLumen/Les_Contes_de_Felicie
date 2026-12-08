@@ -1,4 +1,6 @@
 import { Routes } from '@angular/router';
+import { provideRouter, withHashLocation, withInMemoryScrolling } from '@angular/router';
+
 
 export const routes: Routes = [
     { 
@@ -20,3 +22,10 @@ export const routes: Routes = [
     { path: '', redirectTo: 'accueil', pathMatch: 'full' },
     { path: '**', redirectTo: 'accueil' }
 ];
+
+
+provideRouter(
+    routes,
+    withHashLocation(),
+    withInMemoryScrolling({ anchorScrolling: 'enabled' })
+)

@@ -83,6 +83,32 @@ export const GALERIES_GROUPES : Galerie[] = [
         ]
     },
 
+    /* THOO - FELIX - EIRIAN */
+    {
+        id : "thoo-felix-eirian",
+        spoiler : false,
+        path : "assets/01_Groupes/",
+        img : [
+            "MadPixelle2.png",
+        ],
+        artist:[
+            "MadPixelle",
+        ]
+    },
+
+        /* THOO - MEDIEN - ZORIGAITZA */
+    {
+        id : "thoo-medien-zorigaitza",
+        spoiler : false,
+        path : "assets/01_Groupes/",
+        img : [
+            "Newni8.png",
+        ],
+        artist:[
+            "Newni",
+        ]
+    },
+
     /* ORPHELINAT */
     {
         id : "agathe-txiki-issae-pigne-eirian-turin-vashaya-milo-azken-mielle-thoo-haarch-fushu-meliana-ozzilon-cybele-ezer-soren",
@@ -93,6 +119,18 @@ export const GALERIES_GROUPES : Galerie[] = [
         ],
         artist:[
             "Alix",
+        ]
+    },
+
+    {
+        id : "pigne-cybele-issae-medien-mielle-haarch-turin-ezer-thoo",
+        spoiler : false,
+        path : "assets/01_Groupes/",
+        img : [
+            "Vukk.webp",
+        ],
+        artist:[
+            "Vukk",
         ]
     },
 
@@ -130,6 +168,17 @@ export const GALERIES_GROUPES : Galerie[] = [
         ],
         artist:[
             "MadPixelle",
+        ]
+    },
+    {
+        id : "verveine-silene-felix-kaosa-grimgrim-linja-buster",
+        spoiler : false,
+        path : "assets/01_Groupes/",
+        img : [
+            "Alix2.png",
+        ],
+        artist:[
+            "Alix",
         ]
     },
 

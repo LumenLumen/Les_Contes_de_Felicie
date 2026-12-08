@@ -704,5 +704,233 @@ export const ARTISTS : Artist[] = [
     {
         nom : "pincushiionz",
         lien : "https://vgen.co/pincushiionz"
+    },
+    {
+        nom : "DresdenDolls",
+        lien : "https://artfight.net/~DresdenDolls"
+    },
+    {
+        nom : "riverselkiesing",
+        lien : "https://toyhou.se/riverselkiesing"
+    },
+    {
+        nom : "EvergreenDeer",
+        lien : "https://dappervolk.com/profile/63941"
+    },
+    {
+        nom : "planteis",
+        lien : "https://toyhou.se/planteis"
+    },
+    {
+        nom : "Taylean",
+        lien : "https://artfight.net/~Taylean"
+    },
+    {
+        nom : "SkellaBone",
+        lien : "https://artfight.net/~SkellaBone"
+    },
+    {
+        nom : "DomDomDraka",
+        lien : "https://toyhou.se/DomDomDraka"
+    },
+    {
+        nom : "Shalinka",
+        lien : "https://shalinka.carrd.co/"
+    },
+    {
+        nom : "gasterblasted",
+        lien : "https://toyhou.se/gasterblasted"
+    },
+    {
+        nom : "saucisse_box",
+        lien : "https://www.instagram.com/saucisse_box/"
+    },
+    {
+        nom : "Sheenon",
+        lien : "https://discord.com/users/779423970357149716"
+    },
+    {
+        nom : "kyalebi",
+        lien : "https://sites.google.com/view/kyalebi-illustration/networks?authuser=0"
+    },
+    {
+        nom : "NeptonicCreations",
+        lien : "https://toyhou.se/NeptonicCreations"
+    },
+    {
+        nom : "Ryukamiki",
+        lien : "https://toyhou.se/Ryukamiki"
+    },
+    {
+        nom : "FleshQB",
+        lien : "https://artfight.net/~FleshQB"
+    },
+    {
+        nom : "beneaththebrine",
+        lien : "https://toyhou.se/beneaththebrine"
+    },
+    {
+        nom : "ChocoChan",
+        lien : "https://toyhou.se/ChocoChan"
+    },
+    {
+        nom : "Idrael",
+        lien : "https://toyhou.se/Idrael"
+    },
+    {
+        nom : "Primpeez",
+        lien : "https://toyhou.se/Primpeez"
+    },
+    {
+        nom : "marcymon",
+        lien : "https://toyhou.se/marcymon"
+    },
+    {
+        nom : "Hallow_",
+        lien : "https://toyhou.se/Hallow_"
+    },
+    {
+        nom : "Torocoros",
+        lien : "https://toyhou.se/Torocoros"
+    },
+    {
+        nom : "Feline_Vomit",
+        lien : "https://toyhou.se/Feline_Vomit"
+    },
+    {
+        nom : "Criminalicy",
+        lien : "https://toyhou.se/Criminalicy"
+    },
+    {
+        nom : "kanari",
+        lien : "https://toyhou.se/kanari"
+    },
+    {
+        nom : "starstruck_critter",
+        lien : "https://toyhou.se/starstruck_critter"
+    },
+    {
+        nom : "Shadowdr262",
+        lien : "https://toyhou.se/Shadowdr262"
+    },
+    {
+        nom : "emoscot",
+        lien : "https://artfight.net/~emoscot"
+    },
+    {
+        nom : "Hélerïs",
+        lien : "https://artfight.net/~H%C3%A9ler%C3%AFs"
+    },
+    {
+        nom : "StopReadingThisName",
+        lien : "https://toyhou.se/StopReadingThisName"
+    },
+    {
+        nom : "hornedfrog",
+        lien : "https://ko-fi.com/hornedfrog"
+    },
+    {
+        nom : "Spike",
+        lien : "https://ko-fi.com/peachthepitch/commissions"
+    },
+    {
+        nom : "293b95",
+        lien : "https://toyhou.se/293b95"
+    },
+    {
+        nom : "R0ze",
+        lien : "https://toyhou.se/R0ze"
+    },
+    {
+        nom : "Conan_moss",
+        lien : "https://toyhou.se/Conan_moss"
+    },
+    {
+        nom : "potownperuzzer",
+        lien : "https://toyhou.se/potownperuzzer"
+    },
+    {
+        nom : "marie_skye",
+        lien : "https://www.instagram.com/mariedinh_/"
+    },
+    {
+        nom : "StormCloud",
+        lien : "https://toyhou.se/StormCloud"
+    },
+    {
+        nom : "Ghostnoodlez",
+        lien : "https://toyhou.se/Ghostnoodlez"
+    },
+    {
+        nom : "SpectralLights",
+        lien : "https://toyhou.se/SpectralLights"
+    },
+    {
+        nom : "Starryships",
+        lien : "https://toyhou.se/Starryships"
+    },
+    {
+        nom : "Calia",
+        lien : "https://toyhou.se/Calia"
+    },
+    {
+        nom : "Starphobia",
+        lien : "https://www.artfol.co/Starphobia"
+    },
+    {
+        nom : "DOGBRAIN",
+        lien : "https://dappervolk.com/profile/19114"
+    },
+    {
+        nom : "cinnabowlii",
+        lien : "https://toyhou.se/cinnabowlii"
+    },
+    {
+        nom : "Mikimu",
+        lien : "https://toyhou.se/Mikimu"
+    },
+    {
+        nom : "Roten",
+        lien : "https://toyhou.se/Roten"
+    },
+    {
+        nom : "CloudyOrchards",
+        lien : "https://toyhou.se/CloudyOrchards"
+    },
+    {
+        nom : "CryptiCal_Amity",
+        lien : "https://toyhou.se/CryptiCal_Amity"
+    },
+    {
+        nom : "crypticemu",
+        lien : "https://toyhou.se/crypticemu"
+    },
+    {
+        nom : "Chanacabra",
+        lien : "https://toyhou.se/Chanacabra"
+    },
+    {
+        nom : "P_Ren",
+        lien : "https://toyhou.se/P_Ren"
+    },
+    {
+        nom : "Pretty_Boy",
+        lien : "https://toyhou.se/Pretty_Boy"
+    },
+    {
+        nom : "WaffleCat",
+        lien : "https://toyhou.se/WaffleCat"
+    },
+    {
+        nom : "LocalAtlas",
+        lien : "https://www1.flightrising.com/clan-profile/592006"
+    },
+    {
+        nom : "BrightEyes101",
+        lien : "https://www1.flightrising.com/clan-profile/447210"
+    },
+    {
+        nom : "cirrisky",
+        lien : "https://toyhou.se/cirrisky"
     }
 ]

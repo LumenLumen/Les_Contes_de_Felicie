@@ -248,6 +248,31 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ]
     },
 
+    /* MÉDIEN - THOO */
+    {
+        id : "medien-thoo",
+        spoiler : false,
+        path : "assets/00_Relations/MedienThoo/",
+        img : [
+            'kyalebi.jpg',
+            'newni.png',
+            'newni2.png',
+            'newni3.png',
+            'newni4.png',
+            'planteis.png',
+            'Ryukamiki.png',
+        ],
+        artist:[
+            'kyalebi',
+            'newni',
+            'newni',
+            'newni',
+            'newni',
+            'planteis',
+            'Ryukamiki',
+        ]
+    },
+
     /* MILO - THOO */
     {
         id : "milo-thoo",
