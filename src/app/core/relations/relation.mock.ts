@@ -12,7 +12,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'grimgrim',
                 note: 8,
                 description: 'Buster est protecteur avec Grimgrim, notamment quand elle interagit avec les clients. Ceux-ci ne sont pas toujours agréables avec elle, et il n\'hésite pas à les renvoyer chez eux s\'ils ne coopèrent pas. Ainsi, Buster et Grimgrim ont développé une relation de confiance et apprécient plaisanter ensemble. ',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'grimgrim',
@@ -34,7 +34,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'kaosa',
                 note: 7,
                 description: 'Buster apprécie Kaosa pour sa vigueur et sa bonne humeur à toute épreuve. Il lui fait pleinement confiance pour s\'occuper des griffons et des livraisons. Il apprécie également l\'avoir autour d\'un repas d\'équipe, elle est le genre à mettre l\'ambiance.',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'kaosa',
@@ -56,7 +56,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'kerme',
                 note: 7,
                 description: 'Buster aime beaucoup Kerme pour sa droiture et sa bonne humeur. Il apprécie plaisanter avec et passer du temps en sa présence. Il tend à le trouver rassurant. Pendant longtemps, il a préparé des calmants pour Kerme, pour l\'aider avec son hyper-vigilance et ses crises d\'angoisse.',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'kerme',
@@ -78,7 +78,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'linja',
                 note: 10,
                 description: 'Linja est la grand-mère de Buster. Buster considère Linja comme une figure maternelle et sa confidente. Ils sont très proches et s\'entraident dans la gestion de l\'herboristerie. Buster sait cependant que Linja détient des secrets de famille et il se doute qu\'elle est la raison pour laquelle il ne connait pas sa famille éloignée. ',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'linja',
@@ -100,7 +100,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'medien',
                 note: 7,
                 description: 'Buster apprécie Médien, même s\'il le trouve très étrange parfois. Médien est un client régulier au vue de la qualité de son système immunitaire, donc Buster a appris à le connaître. À l\'aise en apparence, anxieux au fond, souvent malade mais guérit très vite de ses blessures, possède une magie singulière, jeune mais très cultivé, capable d\'être au fond du trou un jour et comme une fleur au printemps le lendemain, un drôle d\'énergumène. Malgré les surprises qu\'il réserve, Buster aime discuter avec lui, Médien a quelque chose de très humain, quelque chose qui donne envie de passer du temps avec lui. ',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'medien',
@@ -122,7 +122,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'thoo',
                 note: 7,
                 description: 'Buster apprécie Thoo malgré quelques crises de colère. Il a rapidement compris que la patience et le calme étaient la clé. Il a donc pris le temps de gagner la confiance de Thoo, non sans se servir de la curiosité insatiable de Thoo. Il apprécie ses questions, même si elles sont parfois fatigantes. Même si leur relation est bien cadrée aujourd\'hui, Thoo a tout même représenté une sacrée charge émotionnelle pour Buster au début de son mentorat.',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'thoo',
@@ -130,6 +130,28 @@ export const RELATIONS: Relation[] = [
                 note: 7,
                 description: 'Thoo apprécie Buster. Il est son principal mentor à l\'herboristerie. Elle fascinée par sa minutie et son organisation. Malgré les crises occasionnelles de Thoo, Buster n\'a jamais monté la voix, et leur relation est posée. Thoo aime le fait de pouvoir lui poser tout plein de questions sans jamais qu\'il ne semble s\'en lasser. Elle laisse sa curiosité s\'exprimer avec lui.',
                 iconPath: 'assets/Thoo/newni2.png'
+            },
+        ]
+    },
+
+    /* BUSTER - SILÈNE */
+    {
+        id: 'buster-silene',
+        characterIds: ['buster', 'silene'],
+        opinions: [
+            {
+                authorId: 'buster',
+                targetId: 'silene',
+                note: 4,
+                description: 'Buster entretient une relation souvent compliquée avec Silène. S\'il cherche la paix avec lui, le félin ronchon n\'est pas toujours de cet avis. Gérer les remarques de Silène est épuisant. La plupart du temps, il fait mine de ne pas les entendre. Il suppose que Silène finira par se lasser.\nBuster sait que Silène et Verveine sont très proches et il essait de respecter au mieux leur proximité, même s\'il a souvent l\'impression que c\'est un moment propice pour que Silène crache sur lui dans son dos.',
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
+            },
+            {
+                authorId: 'silene',
+                targetId: 'buster',
+                note: 2,
+                description: 'Silène déteste Buster depuis qu\'il sait qu\'il a des sentiments pour Verveine, son protégé. Cela vient sans doute de son côté territorial et surprotecteur. Il juge Buster trop faible pour protéger Verveine et le met en danger (de par leur couple homosexuel) alors que Verveine pourrait avoir une petite vie tranquille sans lui. Ainsi, il se défoule régulièrement sur lui et ne manque pas une occassion de lui faire une remarque. Avec le temps, il tends à se calmer. Peut-être qu\'il se rassure ?\nSa loyauté envers Verveine le pousse à tolérer Buster et malgré la défiance qu\'il lui porte et à ne pas le mettre en danger (en le dénonçant par exemple).',
+                iconPath: 'assets/Silene/Calia.png'
             },
         ]
     },
@@ -144,7 +166,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'verveine',
                 note: 10,
                 description: 'Buster aime Verveine et souhaite passer le restant de ses jours avec. Ils doivent cependant cacher leur couple aux yeux des autres, ce que Buster ne vit pas toujours très bien. Au fond, il aimerait partager plus à quel point il trouve Verveine génial.\nBuster est très attentif à Verveine et à sa santé (notamment celle de sa plante). Il aime lui accorder des attentions discrètes. Il est très tendre avec lui et fait en sorte de lui offrir la vie la plus paisible possible. Buster a donc tendance à ne pas se confier sur ses propres problèmes « pour le préserver », ce que Verveine lui reproche parfois.',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'verveine',
@@ -166,7 +188,7 @@ export const RELATIONS: Relation[] = [
                 targetId: 'zorigaitza',
                 note: 4,
                 description: 'Buster a entendu beaucoup de bien de Zorigaitza par le biais de Linja, sa grand-mère étant donné que les deux sont amis. Cependant, il laisse volontairement une certaine distance entre lui et le maire. Leur relation est donc très professionnelle, Buster discute assez peu avec Zorigaitza de la pluie et du beau temps.\nSa méfiance vient sans doute de la position d\'autorité de Zorigaitza. Il sait que si la relation entre Verveine et lui est découverte, Zorigaitza ne fera probablement rien pour les aider malgré son amitié pour Linja et ses valeurs sociales.',
-                iconPath: 'assets/Buster/newni6.png'
+                iconPath: 'assets/Buster/WorkOutfits/Vukk.png'
             },
             {
                 authorId: 'zorigaitza',
@@ -222,6 +244,28 @@ export const RELATIONS: Relation[] = [
         ]
     },
 
+    /* GRIMGRIM - SILENE */
+    {
+        id: 'grimgrim-silene',
+        characterIds: ['grimgrim', 'silene'],
+        opinions: [
+            {
+                authorId: 'silene',
+                targetId: 'grimgrim',
+                note: 6,
+                description: 'Silène apprécie Grimgrim notamment parce qu\'elle a vécu des expériences similaires à Verveine et qu\'il a de l\'empathie. Il est plus tolérant avec elle que la plupart des autres personnes et daignerait même l\'aider si elle en a besoin, en bon seigneur.\nIl ne la connaît pas si bien autrement, ils discutent peu.',
+                iconPath: 'assets/Silene/MadPixelle.gif'
+            },
+            {
+                authorId: 'grimgrim',
+                targetId: 'silene',
+                note: 4,
+                description: 'Grimgrim évite autant que possible de se retrouver dans le chemin de ce vieux grincheux de Silène. Elle ne le déteste pas, mais après avoir vu comment il pouvait se montrer hargneux avec Buster, elle préfère le laisser tranquille. Étant tous les deux des fortes têtes, elle juge plus sage d\'éviter tout conflit.',
+                iconPath: 'assets/Grimgrim/sugarcube.png'
+            },
+        ]
+    },
+
     /* GRIMGRIM - VERVEINE */
     {
         id: 'grimgrim-verveine',
@@ -261,7 +305,29 @@ export const RELATIONS: Relation[] = [
                 targetId: 'kerme',
                 note: 8,
                 description: 'Médien sait que Kerme est un ancien soldat et qu\'il en garde des séquelles, c\'est le premier à réagir quand il voit que Kerme souffre de ses traumatismes. Il est très empathique envers Kerme et l\'apprécie pour son humour et sa façon de mettre les gens autour de lui à l\'aise. Ils communiquent plutôt bien ensemble.',
-                iconPath: 'assets/Medien/newni2.png'
+                iconPath: 'assets/Medien/TeacherOutfit/todayisdeadinside.png'
+            },
+        ]
+    },
+
+    /* LINJA - SILENE */
+    {
+        id: 'linja-silene',
+        characterIds: ['linja', 'silene'],
+        opinions: [
+            {
+                authorId: 'silene',
+                targetId: 'linja',
+                note: 8,
+                description: 'Silène apprécie Linja et sa présence. C\'est probablement la seule autre personne à part Verveine de qu\'il accepterait de recevoir des caresses ou de la tendresse. Il se sent étrangement apaisé quand il est avec elle. Il lui arrive parfois de discuter avec elle de sujets profonds. Même s\'ils n\'ont pas la même vision du monde, ils se retrouvent entre doyens dans la volonté de protéger l\'herboristerie. Il a une confiance certaine en la vieille femme.\nLinja est pour beaucoup dans l\'apaisement de Silène au sujet de la relation entre Buster et Verveine.',
+                iconPath: 'assets/Silene/MadPixelle.gif'
+            },
+            {
+                authorId: 'linja',
+                targetId: 'silene',
+                note: 6,
+                description: 'Linja a une relation assez nuancée avec Silène. À la fois, elle l\'apprécie pour sa franchise et sa loyauté et à la fois, il peut se montrer très cassant, très virulent quand quelque chose ne lui plait pas. Il ne laisse pas assez les choses se faire d\'elles-mêmes à son goût.\nLinja a eu beaucoup de mal à freiner Silène dans sa frénésie contre Buster lorsqu\'il s\'est déclaré à Verveine, mais c\'est principalement elle qui l\'a temporisé.',
+                iconPath: 'assets/Linja/oceanseas.png'
             },
         ]
     },
@@ -332,24 +398,24 @@ export const RELATIONS: Relation[] = [
         ]
     },
 
-    /* PIGNÉ - THOO*/
+    /* MÉDIEN - VERVEINE*/
     {
-        id: 'pigne-thoo',
-        characterIds: ['pigne', 'thoo'],
+        id: 'medien-verveine',
+        characterIds: ['medien', 'verveine'],
         opinions: [
             {
-                authorId: 'pigne',
-                targetId: 'thoo',
-                note: 8,
-                description: 'Pigné a été attiré par ce petit quelque chose de draconique qu\'il a tout de suite ressenti chez Thoo. Il s\'entend bien avec elle et ils passent beaucoup de temps ensemble.',
-                iconPath: 'assets/Pigne/newni12.png'
+                authorId: 'medien',
+                targetId: 'verveine',
+                note: 7,
+                description: 'Médien et Verveine n\'échangent généralement pas beaucoup mais leur discussions sont confortables. Médien apprécie le calme apparent de Verveine, bien qu\'il devine parfois ses inquiétudes. Il essaie parfois de le rassurer par des petits mots gentils, sans trop en faire non plus.\nMédien se doute que Verveine et Buster sont en couple, mais reste silencieux sur le sujet.',
+                iconPath: 'assets/Medien/newni2.png'
             },
             {
-                authorId: 'thoo',
-                targetId: 'pigne',
-                note: 9,
-                description: 'Thoo adore Pigné ! Ils jouent souvent ensemble et sont très proches. Il n\'est pas rare que Thoo se réfugie auprès de Pigné lorsqu\'elle est contrariée ou énervée. Pigné est son plus gros soutien émotionnel depuis que Thoo vit à l\'orphelinat.',
-                iconPath: 'assets/Thoo/MadPixelle.gif'
+                authorId: 'verveine',
+                targetId: 'medien',
+                note: 7,
+                description: 'Verveine apprécie Médien pour sa gentilesse. Sa présence lui est plutôt confortable bien que Verveine ne cherche pas sa compagnie non plus. Médien a parfois des comportements ou des réflexions que Verveine trouve étranges mais l\'herboriste ne dit généralement rien. Il garde ses remarques pour lui. Chacun ses secrets, pas vrai ?',
+                iconPath: 'assets/Zorigaitza/Chose_Crevette.png'
             },
         ]
     },
@@ -376,6 +442,50 @@ export const RELATIONS: Relation[] = [
         ]
     },
 
+    /* MIELLE - MILO */
+    {
+        id: 'mielle-milo',
+        characterIds: ['milo', 'mielle'],
+        opinions: [
+            {
+                authorId: 'milo',
+                targetId: 'mielle',
+                note: 6,
+                description: 'Milo considère Mielle comme un enfant et ressent généralement leur différence de maturité dans leurs rares échanges. Milo n\'apprécie pas particulièrement Mielle, mais cela ne le rebute pas de passer un peu de temps avec non plus. Il déteste cependant quand Mielle commence à faire ses crises et à crier.',
+                iconPath: 'assets/Milo/Chat/barntaroo.png'
+            },
+            {
+                authorId: 'mielle',
+                targetId: 'milo',
+                note: 7,
+                description: 'Mielle aime bien Milo, notamment pour ce qu\'il cuisine occassionnellement à l\'orphelinat ou ce qu\'il ramène de la boulangerie où il fait son apprentissage. Ol est particulièrement friand de biscuits et n\'hésitera pas à en quémander. Mielle a sinon peu d\'interactions avec Milo étant donné que celui-ci suit son apprentissage plutôt que de suivre les cours de l\'orphelinat. Les seuls moments où tous les deux sont susceptibles de se croiser sont en soirée ou au réfectoire.',
+                iconPath: 'assets/Mielle/LokiCuddly.webp'
+            },
+        ]
+    },
+
+    /* MIELLE - THOO */
+    {
+        id: 'mielle-thoo',
+        characterIds: ['mielle', 'thoo'],
+        opinions: [
+            {
+                authorId: 'thoo',
+                targetId: 'mielle',
+                note: 7,
+                description: 'Thoo est parfois un peu moqueuse avec Mielle, même si elle ne veut pas lui nuire. Si elle voit que Mielle réagit mal, elle arrête. Thoo apprécie Mielle, son air stupide et son imagination débordante plus qu\'elle ne l\'admettra jamais. Mielle l\'amuse beaucoup, ce qui n\'est pas donné à tout le monde. En revanche, elle a tendance à ne pas lo prendre au sérieux et a manqué d\'empathie envers ol. Peut-être qu\'elle lo considère comme un animal de compagnie divertissant ?',
+                iconPath: 'assets/Thoo/17yo/newni.png'
+            },
+            {
+                authorId: 'mielle',
+                targetId: 'thoo',
+                note: 7,
+                description: 'Mielle aime bien Thoo parce qu\'elle rigole à ses blagues, mais ol comprend parfois qu\'elle lo prend pour un idiot et se vexe. Sa relation avec elle est donc un peu comme la pluie et le beau temps. Ol tend malgré tout à l\'apprécier car peu de « grands » lui accorde autant d\'attention qu\'elle.\nMielle sait que Thoo est friande d\'histoire avec des dragons surpuissants qui dégomment tout le monde et lui en invente temps en temps.',
+                iconPath: 'assets/Mielle/caiindyGuts.jpg'
+            },
+        ]
+    },
+
     /* MILO - THOO */
     {
         id: 'milo-thoo',
@@ -394,6 +504,50 @@ export const RELATIONS: Relation[] = [
                 note: 7,
                 description: 'Thoo apprécie Milo, ils font partis du même groupe d\'amis. Parfois, elle le trouve un peu pénible car il s\'alarme du moindre mot plus haut que les autres. Milo apaise régulièrement les tensions entre Thoo et Azken. \nIl est naïf et faible aux yeux de Thoo, alors elle ressent parfois le besoin de le ménager ou de l\'aider. Cela lui est déjà arrivé de se confier à lui sur des petits désagréments. Elle a une certaine confiance en lui. ',
                 iconPath: 'assets/Thoo/MadPixelle.gif'
+            },
+        ]
+    },
+
+    /* PIGNÉ - THOO*/
+    {
+        id: 'pigne-thoo',
+        characterIds: ['pigne', 'thoo'],
+        opinions: [
+            {
+                authorId: 'pigne',
+                targetId: 'thoo',
+                note: 8,
+                description: 'Pigné a été attiré par ce petit quelque chose de draconique qu\'il a tout de suite ressenti chez Thoo. Il s\'entend bien avec elle et ils passent beaucoup de temps ensemble.',
+                iconPath: 'assets/Pigne/newni12.png'
+            },
+            {
+                authorId: 'thoo',
+                targetId: 'pigne',
+                note: 9,
+                description: 'Thoo adore Pigné ! Ils jouent souvent ensemble et sont très proches. Il n\'est pas rare que Thoo se réfugie auprès de Pigné lorsqu\'elle est contrariée ou énervée. Pigné est son plus gros soutien émotionnel depuis que Thoo vit à l\'orphelinat.',
+                iconPath: 'assets/Thoo/MadPixelle.gif'
+            },
+        ]
+    },
+
+    /* SILÈNE - VERVEINE */
+    {
+        id: 'silene-verveine',
+        characterIds: ['silene', 'verveine'],
+        opinions: [
+            {
+                authorId: 'silene',
+                targetId: 'verveine',
+                note: 10,
+                description: 'Silène considère Verveine comme son protégé et il est prêt à le suivre jusqu\'à l\'autre bout du monde. Il est toujours le premier à s\'enquérir de son état et est capable de se montrer invasif. Pour autant, il essaie de ne pas trop couver Verveine. Difficile de savoir d\'où lui vient son attachement, même pour le concerné. Ils se sont rencontrés en voyage et Silène a tenu à rester auprès de l\'adolescent pour le protéger de ceux qui pourraient lui faire du mal.\nIl est particulièrement peu enjoué de la relation entre Buster et Verveine et le fait signifier régulièrement, bien qu\'il se soit calmé de ce côté (il fût un temps où il était infernal).',
+                iconPath: 'assets/Silene/Calia.png'
+            },
+            {
+                authorId: 'verveine',
+                targetId: 'silene',
+                note: 9.5,
+                description: 'Silène est le meilleur ami de Verveine. Il se tourne souvent vers lui dans les moments difficiles, et c\'est avec lui qu\'il est le plus loquace. Silène est son confident et il le trouve de bons conseils. Verveine apprécie le côté grincheux et acerbe de Silène car lui-même est incapable de s\'exprimer comme lui, Silène se défoule parfois un peu pour lui.\nSilène l\'accompagne généralement dans ses sorties en ville et veille sur lui.',
+                iconPath: 'assets/Verveine/Daily/pincushiionz.png'
             },
         ]
     },

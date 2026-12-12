@@ -288,6 +288,7 @@ export const GALERIES : Galerie[] = [
             "fyrenos.png",
             "fyrenos2.png",
             "Hiroko.png",
+            "LokiCuddly.webp",
             "MadPixelle.jpg",
             "newni.gif",
             "newni.png",
@@ -309,6 +310,7 @@ export const GALERIES : Galerie[] = [
             "fyrenos",
             "fyrenos",
             "Hiroko",
+            "LokiCuddly",
             "MadPixelle",
             "Newni",
             "Newni",
@@ -965,7 +967,7 @@ export const GALERIES : Galerie[] = [
     },
 
     /* SILÈNE */
-        {
+    {
         id : "silene",
         spoiler : false,
         path : "assets/Silene/",
@@ -1018,6 +1020,7 @@ export const GALERIES : Galerie[] = [
             "Starryships.png",
             "StopReadingThisName.png",
             "StormCloud.png",
+            "StormDrawsStuff.png",
             "Toxicc.png",
             "WaffleCat.png",
         ],
@@ -1070,11 +1073,12 @@ export const GALERIES : Galerie[] = [
             "Starryships",
             "StopReadingThisName",
             "StormCloud",
+            "StormDrawsStuff",
             "Toxicc",
             "WaffleCat"
         ]
     },
-            {
+    {
         id : "silene-spoiler",
         spoiler : true,
         path : "assets/Silene/",
@@ -1083,6 +1087,51 @@ export const GALERIES : Galerie[] = [
         ],
         artist : [
             "newni",
+        ]
+    },
+
+
+    /* BUSTER */
+    {
+        id : "buster-work",
+        spoiler : false,
+        path : "assets/Buster/WorkOutfits/",
+        img : [
+            "fyrenos.png",
+            "newni6.png",
+            "Vukk.png"
+        ],
+        artist : [
+            "fyrenos",
+            "Newni",
+            "Vukk"
+        ]
+    },
+    {
+        id : "buster-cat",
+        spoiler : false,
+        path : "assets/Buster/Chat/",
+        img : [
+            "leafyle.jpg",
+            "newni.gif",
+            "newni.jpg",
+            "newni.png",
+            "newni2.png",
+            "newni3.png",
+            "newni4.png",
+            "newni5.png",
+            "Vukk.gif"
+        ],
+        artist : [
+            "leafyle",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Newni",
+            "Vukk"
         ]
     },
 ]

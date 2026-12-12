@@ -12,11 +12,24 @@ export class GalerieComponent {
 
   @Input() id!: string;
 
-  galerie : Galerie | undefined; 
+  galerie : Galerie | undefined;
+  imageIndices: number[] = [];
 
   ngOnInit(): void {
     if (this.id) {
-      this.galerie = GALERIES.find(a => a.id.toLowerCase() === this.id.toLowerCase())
+      this.galerie = GALERIES.find(
+        a => a.id.toLowerCase() === this.id.toLowerCase()
+      );
+
+      if (this.galerie) {
+        this.imageIndices = this.galerie.img.map((_, index) => index);
+
+        for (let i = this.imageIndices.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [this.imageIndices[i], this.imageIndices[j]] =
+            [this.imageIndices[j], this.imageIndices[i]];
+        }
+      }
     }
   }
 }

@@ -1,11 +1,11 @@
 @if (galerie) {
     <div class="galerie-container">
-        @for (imageUrl of galerie.img; track $index) {
+        @for (index of imageIndices; track index) {
         <div class="galerie-item">
             <app-image
-            [img]="galerie.path + galerie.img[$index]"
-            [artist]="galerie.artist[$index]"
-            [alt]="galerie.artist[$index]"
+            [img]="galerie.path + galerie.img[index]"
+            [artist]="galerie.artist[index]"
+            [alt]="galerie.artist[index]"
             height="100%"
             [spoiler]="galerie.spoiler">
             </app-image>

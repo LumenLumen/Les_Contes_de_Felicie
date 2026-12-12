@@ -53,25 +53,28 @@ export class SoloRelComponent implements OnInit {
           .map((opinion) => {
             const images = this.loadRelationGaleries(relation);
             const imagesWithoutSpoilers = images.filter((image) => !image.spoiler);
+            const interactionImages = this.loadRelationGaleries(relation, false)
+              .filter((image) => !image.spoiler);
+            const randomImagePool = interactionImages.length
+              ? interactionImages
+              : imagesWithoutSpoilers;
 
             return {
               relation,
               opinion,
               galeries: this.relationsService.getGaleriesForRelation(relation, this.galeries),
               images,
-              randomImage: imagesWithoutSpoilers.length
-                ? imagesWithoutSpoilers[
-                    Math.floor(Math.random() * imagesWithoutSpoilers.length)
-                  ]
+              randomImage: randomImagePool.length
+                ? randomImagePool[Math.floor(Math.random() * randomImagePool.length)]
                 : undefined,
             };
           })
       );
   }
 
-  private loadRelationGaleries(relation: Relation): RelationGalleryItem[] {
+  private loadRelationGaleries(relation: Relation, includeGroupes = true): RelationGalleryItem[]{
     return this.relationsService
-      .getGaleriesForRelation(relation, this.galeries)
+      .getGaleriesForRelation(relation, this.galeries, {includeGroupes})
       .flatMap((galerie) => {
         const count = Math.min(galerie.img?.length ?? 0, galerie.artist?.length ?? 0);
         return Array.from({ length: count }, (_, i) => {

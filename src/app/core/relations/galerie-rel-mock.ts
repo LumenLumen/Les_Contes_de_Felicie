@@ -130,6 +130,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ]
     },
 
+    /* BUSTER - SILENE */
+    {
+        id : "buster-silene",
+        spoiler : false,
+        path : "assets/00_Relations/BusterSilene/",
+        img : [
+            'cirrisky.png'
+        ],
+        artist:[
+            'cirrisky'
+        ]
+    },
+
     /* KERME - MÉDIEN */
     {
         id : "kerme-medien",
@@ -153,6 +166,19 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ],
         artist:[
             'Halaalbun'
+        ]
+    },
+
+    /* LINJA - VERVEINE */
+    {
+        id : "linja-verveine",
+        spoiler : false,
+        path : "assets/00_Relations/LinjaVerveine/",
+        img : [
+            'Mimii.png'
+        ],
+        artist:[
+            'Mimii'
         ]
     },
 
@@ -296,6 +322,23 @@ export const GALERIES_RELATIONS : Galerie[] = [
         ],
         artist:[
             'SoftieTheQuail'
+        ]
+    },
+
+    /* SILENE - VERVEINE */
+    {
+        id : "silene-verveine",
+        spoiler : false,
+        path : "assets/00_Relations/SileneVerveine/",
+        img : [
+            'Ako.png',
+            'newni.png',
+            'Vukk.png'
+        ],
+        artist:[
+            'Ako',
+            'newni',
+            'Vukk'
         ]
     },
 

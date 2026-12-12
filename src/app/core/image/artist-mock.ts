@@ -932,5 +932,17 @@ export const ARTISTS : Artist[] = [
     {
         nom : "cirrisky",
         lien : "https://toyhou.se/cirrisky"
+    },
+    {
+        nom : "StormDrawsStuff",
+        lien : "https://toyhou.se/StormDrawsStuff"
+    },
+    {
+        nom : "Mimii",
+        lien : "https://mimiiwoof.straw.page/"
+    },
+    {
+        nom : "leafyle",
+        lien : "https://toyhou.se/leafyle"
     }
 ]

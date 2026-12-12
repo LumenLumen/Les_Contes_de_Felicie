@@ -137,13 +137,13 @@ $mobile-breakpoint: 768px;
 // Cœur brisé rempli (notes < 5)
 .broken-heart.is-broken-full .heart-svg {
     .heart-broken-body {
-        fill: var(--main-color);
-        stroke: var(--secondary-color);
+        fill: var(--tertiary-color);
+        stroke: var(--main-color);
         opacity: 1;
     }
 
     .heart-crack {
-        stroke: var(--secondary-color);
+        stroke: var(--main-color);
         opacity: 1;
     }
 }
