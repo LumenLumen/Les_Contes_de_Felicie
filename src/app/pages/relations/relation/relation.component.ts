@@ -24,6 +24,7 @@ export interface RelationGalleryItem {
 export class RelationComponent implements OnChanges {
   @Input({ required: true }) relation!: Relation;
   @Input() galeries?: Galerie[];
+  @Input() langue!: boolean;
 
   firstOpinion?: RelationUnique;
   secondOpinion?: RelationUnique;

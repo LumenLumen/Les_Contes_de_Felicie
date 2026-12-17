@@ -21,13 +21,24 @@
             </div>
             
             <div class="bubble-scroll">
-                <p class="bubble-text">{{ firstOpinion.description }}</p>
+                <p class="bubble-text">
+                    @if (langue){
+                        {{ firstOpinion.description_en }}
+                    }
+                    @else {
+                        {{ firstOpinion.description }}
+                    }
+                </p>
             </div>
 
             <div
                 class="broken-hearts-column"
-                [attr.aria-label]="'Note : ' + firstOpinion.note + ' sur 10'"
-                [title]="firstOpinion.note + ' / 10'"
+                [attr.aria-label]="langue
+                    ? (firstOpinion.type_en)
+                    : (firstOpinion.type)"
+                [title]="langue
+                    ? (firstOpinion.type_en)
+                    : (firstOpinion.type)"
             >
                 <span
                 class="broken-heart"
@@ -75,14 +86,18 @@
         <div class="speech-bubble speech-bubble--right-tail hearts-on-left">
             <div class="char-name-bottom">
                 <a [routerLink]="['/personnages', secondOpinion.authorId]">
-                    <p> {{secondOpinion.authorId}} </p>
+                    <p>{{secondOpinion.authorId}} </p>
                 </a>
             </div>
             
             <div
                 class="broken-hearts-column"
-                [attr.aria-label]="'Note : ' + secondOpinion.note + ' sur 10'"
-                [title]="secondOpinion.note + ' / 10'"
+                [attr.aria-label]="langue
+                    ? (secondOpinion.type_en)
+                    : (secondOpinion.type)"
+                [title]="langue
+                    ? (secondOpinion.type_en)
+                    : (secondOpinion.type)"
             >
                 <span
                 class="broken-heart"
@@ -121,7 +136,14 @@
             </div>
 
             <div class="bubble-scroll">
-                <p class="bubble-text">{{ secondOpinion.description }}</p>
+                <p class="bubble-text">
+                    @if (langue){
+                        {{ secondOpinion.description_en }}
+                    }
+                    @else {
+                        {{ secondOpinion.description }}
+                    }
+                </p>
             </div>
         </div>
 
@@ -140,8 +162,13 @@
 
     <!-- Galerie d'images de la relation -->
     <details class="relation-gallery" *ngIf="allImages.length">
-        <summary>En voir plus ({{ allImages.length }} images dont {{ spoilerImages.length }} masquée(s))</summary>
-
+        @if (langue){
+            <summary>Show more ({{ allImages.length }} pictures including {{ spoilerImages.length }} hidden)</summary>
+        }
+        @else {
+            <summary>En voir plus ({{ allImages.length }} images dont {{ spoilerImages.length }} masquée(s))</summary>
+        }
+        
         <!-- Images non spoilées -->
         <div class="relation-gallery__images" *ngIf="standardImages.length">
             <app-image

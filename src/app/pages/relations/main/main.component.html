@@ -1,48 +1,82 @@
 <app-header></app-header>
 
-<h1>Relations</h1>
+@if(langage){
+    <h1>Relationships</h1>
+} @else {
+    <h1>Relations</h1>
+}
 
-<p>English-speaker? Feel free to use your browser translator!</p>
 <form class="filters-form" (ngSubmit)="applyFilters()">
     <fieldset class="filters-group">
-        <legend>Personnages</legend>
+        @if(langage){
+            <legend>Language</legend>
+        } @else {
+            <legend>Langue</legend>
+        }
+        <div class="filters-row">
+            <label class="filter-field">
+                <select name="lang" [(ngModel)]="langage" (change)="applyFilters()">
+                    <option [ngValue]="false">Français</option>
+                    <option [ngValue]="true">English</option>
+                </select>
+            </label>
+        </div>
+
+    </fieldset>
+    <fieldset class="filters-group">
+        @if(langage){
+            <legend>Characters</legend>
+        } @else {
+            <legend>Personnages</legend>
+        }
 
         <div class="filters-row">
-        <label class="filter-field">
-            <span>Personnage 1</span>
-            <select
-            name="char1"
-            [(ngModel)]="selectedChar1"
-            (change)="applyFilters()"
-            >
-            <option value="">— Tous —</option>
-            <option *ngFor="let charId of availableCharacters" [value]="charId">
-                {{ charId }}
-            </option>
-            </select>
-        </label>
+            <label class="filter-field">
+                @if(langage){
+                    <span>First character</span>
+                } @else {
+                    <span>Premier personnage</span>
+                }
+                <select name="char1" [(ngModel)]="selectedChar1" (change)="applyFilters()">
+                    @if(langage){
+                        <option value="">— All —</option>
+                    } @else {
+                        <option value="">— Tous —</option>
+                    }
+                    <option *ngFor="let charId of availableCharacters" [value]="charId">
+                        {{ charId }}
+                    </option>
+                </select>
+            </label>
 
-        <label class="filter-field">
-            <span>Personnage 2</span>
-            <select
-            name="char2"
-            [(ngModel)]="selectedChar2"
-            [disabled]="!selectedChar1"
-            (change)="applyFilters()"
-            >
-            <option value="">— Tous —</option>
-            <ng-container *ngFor="let charId of availableCharacters">
-                <option *ngIf="charId !== selectedChar1" [value]="charId">
-                {{ charId }}
-                </option>
-            </ng-container>
-            </select>
-        </label>
+            <label class="filter-field">
+                @if(langage){
+                    <span>Second character</span>
+                } @else {
+                    <span>Second personnage</span>
+                }
+                <select name="char2" [(ngModel)]="selectedChar2" [disabled]="!selectedChar1" (change)="applyFilters()">
+                    @if(langage){
+                        <option value="">— All —</option>
+                    } @else {
+                        <option value="">— Tous —</option>
+                    }
+                    <ng-container *ngFor="let charId of availableCharacters">
+                        <option *ngIf="charId !== selectedChar1" [value]="charId">
+                        {{ charId }}
+                        </option>
+                    </ng-container>
+                </select>
+            </label>
         </div>
     </fieldset>
 
     <fieldset class="filters-group">
-        <legend>Nombre d'images</legend>
+        @if(langage){
+            <legend>Pictures number</legend>
+        } @else {
+            <legend>Nombre d'images</legend>
+        }
 
         <div class="filters-row">
         <label class="filter-field">
@@ -74,11 +108,15 @@
     </fieldset>
 
     <fieldset class="filters-group">
-        <legend>Cœurs (0 à 10)</legend>
+        @if(langage){
+            <legend>Hearts number</legend>
+        } @else {
+            <legend>Nombre de cœurs</legend>
+        }
 
         <div class="filters-row">
         <label class="filter-field">
-            <span>Minimum</span>
+            <span>Minimum /10</span>
             <input
             type="number"
             name="minNote"
@@ -92,7 +130,7 @@
         </label>
 
         <label class="filter-field">
-            <span>Maximum</span>
+            <span>Maximum /10</span>
             <input
             type="number"
             name="maxNote"
@@ -113,20 +151,32 @@
             [(ngModel)]="matchAllOpinions"
             (change)="applyFilters()"
         />
-        <span>Les 2 avis doivent respecter la note min/max.</span>
+        @if(langage){
+            <span>Both opinions must respect the min/max notes.</span>
+        } @else {
+            <span>Les 2 avis doivent respecter la note min/max.</span>
+        }
         </label>
     </fieldset>
 </form>
 
 <p class="results-count">
-    {{ relations.length }} relation(s) affichée(s)
+    @if(langage){
+        {{ relations.length }} relationship(s) found
+    } @else {
+        {{ relations.length }} relation(s) affichée(s)
+    }
 </p>
 
 <app-relation
     *ngFor="let relation of relations"
-    [relation]="relation">
+    [relation]="relation" [langue]="langage">
 </app-relation>
 
 <p class="empty-state" *ngIf="relations.length === 0">
-    Aucune relation ne correspond à ces critères.
+    @if(langage){
+        No relationship found matching your criterias.
+    } @else {
+        Aucune relation ne correspond à ces critères.
+    }
 </p>

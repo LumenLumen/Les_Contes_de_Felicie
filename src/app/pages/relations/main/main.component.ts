@@ -21,6 +21,7 @@ export class MainComponent implements OnInit {
   availableCharacters: string[] = [];
 
   // Critères du formulaire
+  langage: boolean = false;
   selectedChar1: string = '';
   selectedChar2: string = '';
   minImages: number | null = null;

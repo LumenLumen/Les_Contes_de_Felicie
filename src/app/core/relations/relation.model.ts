@@ -2,7 +2,10 @@ export interface RelationUnique {
     authorId: string;
     targetId: string;
     note: number;         // de 0 à 10
+    type: string;
+    type_en: string;
     description: string;
+    description_en:string;
     iconPath: string;
 }
 
