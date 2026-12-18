@@ -50,6 +50,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        @if(showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Kaosa/nude_ref.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
@@ -62,6 +63,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
     </div>
 
     <div lang-fr>
@@ -112,6 +114,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        @if(showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Kaosa/nude_ref.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
@@ -124,6 +127,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
     </div>
 </app-langtab>
 
@@ -136,7 +140,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="kaosa"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="kaosa" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="kaosa" [adult]=false></app-solo-rel>
+}
 
 
 

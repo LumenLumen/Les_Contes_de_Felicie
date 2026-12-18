@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[6]"></app-popup>
+<app-popup [warningIds]="[3]"></app-popup>
 <app-image img="assets/Silene/newni2.png" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
@@ -94,8 +94,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="silene"></app-solo-rel>
-
+@if(showSpoilered){
+    <app-solo-rel char="silene" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="silene" [adult]=false></app-solo-rel>
+}
 
 
 

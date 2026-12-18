@@ -1,4 +1,5 @@
 import { Directive, OnInit, OnDestroy, inject, Renderer2 } from '@angular/core';
+import { ContentSettingService } from '../../../core/content-setting.service';
 
 @Directive()
 export abstract class BasePersonnageComponent implements OnInit, OnDestroy {
@@ -6,6 +7,9 @@ export abstract class BasePersonnageComponent implements OnInit, OnDestroy {
     
     // Chaque personnage surcharge cette variable
     abstract themeColor: string;
+
+    constructor(private contentSettingService: ContentSettingService) {}
+    showSpoilered = this.contentSettingService.showSpoileredContent();
 
     ngOnInit(): void {
         document.body.style.setProperty('--bg-color', this.themeColor);

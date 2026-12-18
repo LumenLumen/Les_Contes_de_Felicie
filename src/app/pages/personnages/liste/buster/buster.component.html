@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[1, 2]"></app-popup>
+<app-popup [warningIds]="[1, 9]"></app-popup>
 <app-image img="assets/Buster/newni5.png" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
@@ -230,7 +230,12 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="buster"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="buster" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="buster" [adult]=false></app-solo-rel>
+}
+
 
 
 

@@ -701,12 +701,10 @@ export const GALERIES : Galerie[] = [
         spoiler : true,
         path : "assets/Kerme/NSFW/",
         img : [
-            "miilchka.png",
-            "newni.png"
+            "miilchka.png"
         ],
         artist : [
-            "miilchka",
-            "newni",
+            "miilchka"
         ]
     },
 

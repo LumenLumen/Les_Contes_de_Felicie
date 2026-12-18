@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[3]"></app-popup>
+<app-popup [warningIds]="[7]"></app-popup>
 <app-image img="assets/Medien/YYGemini.png" alt="header" artist="YYGemini"></app-image>
 
 <app-langtab>
@@ -228,7 +228,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="medien"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="medien" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="medien" [adult]=false></app-solo-rel>
+}
 
 
 

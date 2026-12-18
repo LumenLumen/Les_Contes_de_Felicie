@@ -29,6 +29,7 @@
             ]">
         </app-bulletlist>
         <br>
+        @if (showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Zorigaitza/newni2.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
@@ -41,6 +42,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Zorigaitza/newni.png" alt="Référence" artist="Newni"></app-image>
@@ -92,6 +94,7 @@
             ]">
         </app-bulletlist>
         <br>
+        @if (showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Zorigaitza/newni2.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
@@ -104,6 +107,7 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Zorigaitza/newni.png" alt="Référence" artist="Newni"></app-image>
@@ -138,7 +142,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="zorigaitza"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="zorigaitza" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="zorigaitza" [adult]=false></app-solo-rel>
+}
 
 <br><h1>Crédits</h1>
 <p>

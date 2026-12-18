@@ -139,8 +139,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="thoo"></app-solo-rel>
-
+@if(showSpoilered){
+    <app-solo-rel char="thoo" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="thoo" [adult]=false></app-solo-rel>
+}
 
 
 

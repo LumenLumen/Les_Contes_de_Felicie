@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[1, 2, 5]"></app-popup>
+<app-popup [warningIds]="[1, 6]"></app-popup>
 <app-image img="assets/Kerme/newni.gif" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
@@ -38,18 +38,20 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        @if(showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
-                <app-image img="assets/Kerme/NSFW/newni.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
+                <app-image img="assets/Kerme/NSFW/miilchka.png" alt="Référence" artist="miilchka" [spoiler]="true"></app-image>
             </div>
             <div content>
-                <app-bulletlist titre="NSFW REF" [items]="[
+                <app-bulletlist titre="NUDE REF" [items]="[
                     'Kerme has a magical scar on his leg. It is the mark of three projectile impacts. This scar glows slightly in the dark. He received it when he was a soldier.',
                     'Kerme\'s body hair and head hair darken with age. The two tufts on each side of his head are long, floppy ears (like a dachshund\'s).'
                     ]">
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Kerme/Soldier/miilchka.png" alt="Référence" artist="miilchka"></app-image>
@@ -99,18 +101,20 @@
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        @if(showSpoilered){
         <app-flexbox sidePosition="left">
             <div side>
-                <app-image img="assets/Kerme/NSFW/newni.png" alt="Référence" artist="Newni" [spoiler]="true"></app-image>
+                <app-image img="assets/Kerme/NSFW/miilchka.png" alt="Référence" artist="miilchka" [spoiler]="true"></app-image>
             </div>
             <div content>
-                <app-bulletlist titre="NSFW REF" [items]="[
+                <app-bulletlist titre="NUDE REF" [items]="[
                     'Kerme a une cicatrice magique sur sa jambe. C\'est la marque de trois impacts de projectiles. Cette cicatrice brille légèrement dans le noir. Il l\'a reçue lorsqu\'il était soldat.',
                     'Les poils de son corps et de sa tête s\'assombrissent avec l\'âge. Les deux touffes de chaque côté de sa tête sont de longues oreilles tombantes (comme celles d\'un teckel).'
                     ]">
                 </app-bulletlist>
             </div>
         </app-flexbox>
+        }
         <app-flexbox sidePosition="left">
             <div side>
                 <app-image img="assets/Kerme/Soldier/miilchka.png" alt="Référence" artist="miilchka"></app-image>
@@ -235,7 +239,16 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="kerme"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="kerme" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="kerme" [adult]=false></app-solo-rel>
+}
+
+
+
+
+
 
 <br><br><br><h1>GALERIE</h1>
 <p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>
@@ -243,8 +256,11 @@
 <app-galerie id="kerme-daily"></app-galerie>
 <br><h2>Uniforme de soldat (16-24 ans)</h2>
 <app-galerie id="kerme-soldier"></app-galerie>
-<br><h2>NSFW</h2>
-<app-galerie id="kerme-spoiler"></app-galerie>
+@if(showSpoilered){
+    <br><h2>NSFW</h2>
+    <app-galerie id="kerme-spoiler"></app-galerie>
+}
+
 
 
 

@@ -944,5 +944,25 @@ export const ARTISTS : Artist[] = [
     {
         nom : "leafyle",
         lien : "https://toyhou.se/leafyle"
+    },
+    {
+        nom : "charlotte_draws.05",
+        lien : "https://www.instagram.com/charlotte_draws.05/"
+    },
+    {
+        nom : "elmeans17",
+        lien : "https://artfight.net/~elmeans17"
+    },
+    {
+        nom : "weevilpaws",
+        lien : "https://artfight.net/~weevilpaws"
+    },
+    {
+        nom : "Efläan",
+        lien : "https://artfight.net/~Efl%C3%A4an"
+    },
+    {
+        nom : "myo_8",
+        lien : "https://discord.com/users/1056572740351569992"
     }
 ]

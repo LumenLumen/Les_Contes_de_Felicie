@@ -24,6 +24,7 @@ import { SebanComponent } from './liste/seban/seban.component';
 import { VerveineComponent } from './liste/verveine/verveine.component';
 import { NaComponent } from './liste/na/na.component';
 import { SileneComponent } from './liste/silene/silene.component';
+import { AlexComponent } from './liste/alex/alex.component';
 
 
 const routes: Routes = [
@@ -47,7 +48,8 @@ const routes: Routes = [
   { path: 'seban', component: SebanComponent},
   { path: 'verveine', component: VerveineComponent},
   { path: 'na', component: NaComponent},
-  { path: 'silene', component: SileneComponent}
+  { path: 'silene', component: SileneComponent},
+  { path: 'alex', component: AlexComponent}
 ];
 
 @NgModule({
@@ -71,7 +73,8 @@ const routes: Routes = [
     SebanComponent,
     VerveineComponent,
     NaComponent,
-    SileneComponent
+    SileneComponent,
+    AlexComponent
   ],
   imports: [
     CommonModule,

@@ -1,5 +1,5 @@
 <app-backarrow></app-backarrow>
-<app-popup [warningIds]="[1, 2, 4]"></app-popup>
+<app-popup [warningIds]="[1, 5, 8, 9]"></app-popup>
 <app-image img="assets/Verveine/newni2.png" alt="header" artist="Newni"></app-image>
 
 <app-langtab>
@@ -368,8 +368,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="verveine"></app-solo-rel>
-
+@if(showSpoilered){
+    <app-solo-rel char="verveine" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="verveine" [adult]=false></app-solo-rel>
+}
 
 <br><br><br><h1>GALERIE</h1>
 <p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>

@@ -37,6 +37,7 @@ interface RelationOpinionView {
 export class SoloRelComponent implements OnInit {
   @Input({ required: true }) char!: string;
   @Input() galeries?: Galerie[];
+  @Input() adult ?: boolean = false;
 
   relationOpinions: RelationOpinionView[] = [];
 
@@ -72,9 +73,9 @@ export class SoloRelComponent implements OnInit {
       );
   }
 
-  private loadRelationGaleries(relation: Relation, includeGroupes = true): RelationGalleryItem[]{
+  private loadRelationGaleries(relation: Relation, includeGroupes = true, includeSpoilers = this.adult): RelationGalleryItem[]{
     return this.relationsService
-      .getGaleriesForRelation(relation, this.galeries, {includeGroupes})
+      .getGaleriesForRelation(relation, this.galeries, {includeGroupes, includeSpoilers})
       .flatMap((galerie) => {
         const count = Math.min(galerie.img?.length ?? 0, galerie.artist?.length ?? 0);
         return Array.from({ length: count }, (_, i) => {

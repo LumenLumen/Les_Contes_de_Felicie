@@ -1,4 +1,4 @@
-<!--<div
+<div
     class="image-wrapper"
     [class.has-custom-size]="formattedWidth || formattedHeight"
     [style.width]="formattedWidth"
@@ -20,22 +20,4 @@
     }
 
     <span class="tooltip-text">Made by <a [href]="lien">{{ artist }}</a></span>
-</div>-->
-
-@if (!spoiler){
-<div
-    class="image-wrapper"
-    [class.has-custom-size]="formattedWidth || formattedHeight"
-    [style.width]="formattedWidth"
-    [style.height]="formattedHeight"
->
-    <img
-        [src]="img"
-        [alt]="alt"
-        [class.blurred]="spoiler && !isRevealed"
-        [class.has-custom-height]="!!formattedHeight"
-    />
-
-    <span class="tooltip-text">Made by <a [href]="lien">{{ artist }}</a></span>
 </div>
-}

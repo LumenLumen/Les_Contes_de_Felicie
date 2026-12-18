@@ -1,6 +1,7 @@
 import { Component, Input, OnInit } from '@angular/core';
 import { WARNS } from './warn.mock';
 import { Warn } from './warn.model';
+import { ContentSettingService } from '../content-setting.service';
 
 @Component({
   standalone: false,
@@ -21,9 +22,16 @@ export class PopupComponent implements OnInit {
   // Avertissements filtrés à afficher dans la pop-up
   selectedWarns: Warn[] = [];
 
+  constructor(private contentSettingService: ContentSettingService) {}
+  showSpoilered : boolean = this.contentSettingService.showSpoileredContent();
+
   ngOnInit(): void {
     // Filtrer les avertissements en fonction des IDs reçus en paramètre
-    this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id));
+    if (this.showSpoilered){
+      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id) && warn.adultOnly == true);
+    } else {
+      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id) && warn.adultOnly == false);
+    }
   }
 
   // Méthode de validation pour fermer la pop-up

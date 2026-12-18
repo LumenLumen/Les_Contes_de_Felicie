@@ -104,7 +104,11 @@
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="milo"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="milo" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="milo" [adult]=false></app-solo-rel>
+}
 
 
 <br><br><br><h1>GALERIE</h1>

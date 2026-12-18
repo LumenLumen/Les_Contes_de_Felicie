@@ -237,7 +237,11 @@ ations/EzerPigne/taxiicab.png" alt="taxiicab" artist="taxiicab"></app-image>
 
 
 <br><br><br><h1>RELATIONS</h1>
-<app-solo-rel char="pigne"></app-solo-rel>
+@if(showSpoilered){
+    <app-solo-rel char="pigne" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="pigne" [adult]=false></app-solo-rel>
+}
 
 
 
