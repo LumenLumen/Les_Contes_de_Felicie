@@ -1,1 +1,112 @@
-<p>turin works!</p>
+<app-backarrow></app-backarrow>
+<app-popup [warningIds]="[]"></app-popup>
+<app-image img="assets/Turin/Nai.png" alt="header" artist="Nai"></app-image>
+
+<app-langtab>
+    <div lang-en>
+        <app-encadre age="16 years old" size="5.2 ft"
+            desc="Turin has been living at the orphanage for four years. Her family does not come from Félicie, but from Nenan, a country to the north. She knows little about her homeland, which her parents fled for political reasons. Turin dreams of becoming a gemmologist.">
+        </app-encadre>
+        <app-bulletlist titre="MAGIC" [items]="[
+            'Turin can make her yellow and pink spots glow to illuminate her surroundings.'
+            ]">
+        </app-bulletlist>
+        <app-bulletlist titre="NOTES" [items]="[
+            'Often described as weird, Turin loves to surprise people and maintain a mysterious aura. She enjoys creating ambiguity and doubt.', 
+            'Turin is very agile. She uses this talent to suddenly appear in front of people or jump into the middle of conversations. However, she is not very clumsy with her three large fingers. She is comfortable in her own body.',
+            'She likes to watch people and their behaviors while hidden away in a corner. She can sometimes be perceived as a bit oppressive.',
+            'Turin loves gathering pretty stones and things that sparkle. She collects them under the pretense of practicing for her future career as a gemmologist.',
+            ]">
+        </app-bulletlist>
+        <app-bulletlist titre="IDEAS" [items]="[
+            'Turin with her collection of stones or gems.', 
+            'Turin picking a fruit from the top of a tree she climbed with agility.',
+            'Turin in the dark, looking sleepy, lighting her way with her magic.'
+            ]">
+        </app-bulletlist>
+        <br>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Turin/newni.png" alt="Référence" artist="Newni"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="USUAL FORM" [items]="[
+                    'She has a huge, very bushy tail.', 
+                    'Do not remove her necklace. It is a keepsake from her family, and she treasures it dearly around her neck.',
+                    'Do not draw her without her outfit.'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
+    </div>
+
+    <div lang-fr>
+        <app-encadre age="16 ans" size="158 cm" 
+            desc="Turin vit à l'orphelinat depuis quatre ans. Sa famille ne vient pas de Félicie, mais de Nenan, un pays au nord. Elle connaît peu sa terre natale que ses parents ont fui pour des raisons politiques. Turin rêve de devenir gemmologue.">
+        </app-encadre>
+        <app-bulletlist titre="MAGIE" [items]="[
+            'Turin peut faire briller ses tâches jaunes et roses pour s\'éclairer.'
+            ]">
+        </app-bulletlist>
+        <app-bulletlist titre="NOTES" [items]="[
+            'Souvent décrite comme bizarre, Turin adore surprendre les gens et entretenir un air mystérieux. Elle aime semer l\'ambiguïté et le doute.', 
+            'Turin est très agile. Elle se sert de ce talent pour surgir devant les gens ou au milieu de conversations. Elle n\'est cependant pas très habile avec ses trois gros doigts. Elle est à l\'aise dans son corps.',
+            'Elle aime observer les gens et leurs comportements, cachée dans un coin. On peut parfois la trouver un peu oppressante.',
+            'Turin aime ramasser des jolies pierres et les choses qui brillent. Elle les collectionne en prétendant s\'entraîner à son futur métier de gemmologue.',
+            ]">
+        </app-bulletlist>
+        <app-bulletlist titre="IDÉES" [items]="[
+            'Turin et sa collection de pierres ou de gemmes.', 
+            'Turin en train de cueillir un fruit en haut d\'un arbre qu\'elle a escaladé avec agilité.',
+            'Turin dans la nuit, l\'air endormi, en train d\'éclairer son chemin grâce à sa magie.'
+            ]">
+        </app-bulletlist>
+        <br>
+        <app-flexbox sidePosition="left">
+            <div side>
+                <app-image img="assets/Turin/newni.png" alt="Référence" artist="Newni"></app-image>
+            </div>
+            <div content>
+                <app-bulletlist titre="FORME USUELLE" [items]="[
+                    'Elle a une énorme queue très touffue.', 
+                    'N\'enlevez pas son collier. C\'est un souvenir de sa famille, elle le garde précieusement autour de son cou.',
+                    'Ne la dessinez pas sans sa tenue !'
+                    ]">
+                </app-bulletlist>
+            </div>
+        </app-flexbox>
+    </div>
+</app-langtab>
+
+<br>
+<app-image img="assets/Turin/Nai.png" alt="header" artist="Nai"></app-image>
+
+<br><br><br>
+<app-charcard id="turin" image_path="assets/Turin/Vukk.png" artist="Vukk"></app-charcard>
+
+
+
+
+
+
+<br><br><br><h1>RELATIONS</h1>
+@if(showSpoilered){
+    <app-solo-rel char="turin" [adult]=true></app-solo-rel>
+} @else {
+    <app-solo-rel char="turin" [adult]=false></app-solo-rel>
+}
+
+
+<br><br><br><h1>GALERIE</h1>
+<p>N'utilisez pas ces images comme référence, certaines illustrations peuvent contenir des interprétations faites par les artistes ou des anciens designs.</p>
+<br><h2>Forme usuelle</h2>
+<app-galerie id="turin"></app-galerie>
+
+
+
+
+
+<br><h1>CRÉDITS</h1>
+<p>
+    Création et design du personnage : <a href="https://lumenlumen.github.io/CoinDessin/accueil">Newni</a>.<br>
+</p>

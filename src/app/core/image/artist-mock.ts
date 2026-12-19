@@ -964,5 +964,49 @@ export const ARTISTS : Artist[] = [
     {
         nom : "myo_8",
         lien : "https://discord.com/users/1056572740351569992"
+    },
+    {
+        nom : "hnblaz",
+        lien : "https://linktr.ee/HNblaz"
+    },
+    {
+        nom : "Whiles_fog",
+        lien : "https://artfight.net/~Whiles_fog"
+    },
+    {
+        nom : "dreameater10271",
+        lien : "https://toyhou.se/dreameater10271"
+    },
+    {
+        nom : "NewMuune",
+        lien : "https://toyhou.se/NewMuune"
+    },
+    {
+        nom : "SketchbookNo-8",
+        lien : "https://artfight.net/~SketchbookNo-8"
+    },
+    {
+        nom : "llamacore",
+        lien : "https://toyhou.se/llamacore"
+    },
+    {
+        nom : "Starscream",
+        lien : "https://t.me/starcreaming"
+    },
+    {
+        nom : "veryawesomesauce",
+        lien : "https://artsheet.carrd.co/"
+    },
+    {
+        nom : "MissJho",
+        lien : "https://ko-fi.com/missjho?commissionAlias=778f523a75&amp;openCommissionsMenu=True"
+    },
+    {
+        nom : "Finn_ley",
+        lien : "https://toyhou.se/Finn_ley"
+    },
+    {
+        nom : "AmericanShorthair",
+        lien : "https://artfight.net/~AmericanShorthair"
     }
 ]

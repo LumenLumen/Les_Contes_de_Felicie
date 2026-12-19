@@ -1132,4 +1132,42 @@ export const GALERIES : Galerie[] = [
             "Vukk"
         ]
     },
+
+
+    /* TURIN */
+    {
+        id : "turin",
+        spoiler : false,
+        path : "assets/Turin/",
+        img : [
+            "Alec.png",
+            "AmericanShorthair.png",
+            "Finn_ley.gif",
+            "fyrenos.png",
+            "gasterblasted.png",
+            "llamacore.png",
+            "MadPixelle.png",
+            "MadPixelle.webp",
+            "MissJho.png",
+            "newni2.png",
+            "Starscream.png",
+            "veryawesomesauce.png",
+            "Vukk.png",
+        ],
+        artist : [
+            "Alec",
+            "AmericanShorthair",
+            "Finn_ley",
+            "fyrenos",
+            "gasterblasted",
+            "llamacore",
+            "MadPixelle",
+            "MadPixelle",
+            "MissJho",
+            "newni2",
+            "Starscream",
+            "veryawesomesauce",
+            "Vukk",
+        ]
+    },
 ]

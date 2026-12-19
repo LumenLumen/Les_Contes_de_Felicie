@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
+import { BasePersonnageComponent } from '../personnage.component';
 
 @Component({
-  imports: [],
+  standalone :false,
   selector: 'app-turin',
   styleUrl: './turin.component.scss',
   templateUrl: './turin.component.html',
 })
-export class TurinComponent {
+export class TurinComponent extends BasePersonnageComponent{
+  themeColor = '#433d38';
 }

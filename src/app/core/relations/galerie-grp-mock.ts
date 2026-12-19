@@ -194,6 +194,15 @@ export const GALERIES_GROUPES : Galerie[] = [
             "Newni",
         ]
     },
-
-
+    {
+        id : "silene-cybele-linja-verveine-buster-felix-milo",
+        spoiler : false,
+        path : "assets/01_Groupes/",
+        img : [
+            "Alix3.png",
+        ],
+        artist:[
+            "Alix",
+        ]
+    },
 ]
