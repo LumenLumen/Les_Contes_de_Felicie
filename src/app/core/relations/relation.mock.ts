@@ -529,7 +529,7 @@ export const RELATIONS: Relation[] = [
                 type_en: 'Acquaintance',
                 description: 'Verveine apprécie Médien pour sa gentilesse. Sa présence lui est plutôt confortable bien que Verveine ne cherche pas sa compagnie non plus. Médien a parfois des comportements ou des réflexions que Verveine trouve étranges mais l\'herboriste ne dit généralement rien. Il garde ses remarques pour lui. Chacun ses secrets, pas vrai ?',
                 description_en: 'Verveine appreciates Médien for his kindness. His presence feels fairly comfortable, even though Verveine doesn\'t actively seek out his company. Médien occasionally displays behaviors or makes remarks that Verveine finds strange, but the herbalist generally keeps his thoughts to himself. Everyone has their secrets, right?',
-                iconPath: 'assets/Zorigaitza/Chose_Crevette.png'
+                iconPath: 'assets/Verveine/Felin/Temere.png'
             },
         ]
     },
@@ -613,6 +613,62 @@ export const RELATIONS: Relation[] = [
                 type_en: 'Friend',
                 description: 'Mielle aime bien Thoo parce qu\'elle rigole à ses blagues, mais ol comprend parfois qu\'elle lo prend pour un idiot et se vexe. Sa relation avec elle est donc un peu comme la pluie et le beau temps. Ol tend malgré tout à l\'apprécier car peu de « grands » lui accorde autant d\'attention qu\'elle.\nMielle sait que Thoo est friande d\'histoire avec des dragons surpuissants qui dégomment tout le monde et lui en invente temps en temps.',
                 description_en: 'Mielle likes Thoo because she laughs at their jokes, though they sometimes realize she takes them for an idiot and get offended. Their relationship is therefore a bit hit-or-miss. Still, they tend to like her because few of the "older kids" give them as much attention as she does.\nMielle knows Thoo loves stories about overpowered dragons wiping everyone out and makes some up for her from time to time.',
+                iconPath: 'assets/Mielle/caiindyGuts.jpg'
+            },
+        ]
+    },
+
+    /* MIELLE - TURIN */
+    {
+        id: 'mielle-turin',
+        characterIds: ['mielle', 'turin'],
+        opinions: [
+            {
+                authorId: 'turin',
+                targetId: 'mielle',
+                note: 8,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Turin aime beaucoup observer Mielle. Elle lo trouve curieux et imprévisible. Cela stimule sa passion de scruter les gens pour comprendre leurs comportements. Elle ne se rend pas compte qu\'elle l\'oppresse parfois.\nTurin adore surprendre Mielle, se glisser dans son dos et lui fait « bouh ! ». Mielle est particulièrement peu attentif à ce qui l\'entoure donc l\'effet est souvent très réussi. Cela fait beaucoup rire Turin.',
+                description_en: 'Turin really enjoys watching Mielle. She finds them curious and unpredictable. This fuels her passion for observing people in order to understand their behaviour. She doesn’t realise that she sometimes makes them feel uncomfortable.\nTurin loves to startle Mielle, sneaking up behind them and going ‘boo!’. Mielle pays very little attention to their surroundings, so the prank is often a great success. It makes Turin laugh a lot.',
+                iconPath: 'assets/Turin/llamacore.png'
+            },
+            {
+                authorId: 'mielle',
+                targetId: 'turin',
+                note: 3,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Mielle n\'aime pas Turin, elle lui fait peur. Ol la voit comme une espèce d\'ombre insaisissable qui rit de ses frayeurs. Ol se sent souvent mal à l\'aise, comme une proie, quand elle l\'observe. Ol cherche l\'attention, mais pas ce genre d\'attention.\nMielle évite Turin autant que possible et n\'est pas rassuré quand elle est dans les environs. Ol a l\'impression que si ol détourne le regard, elle sera dans son dos la seconde d\'après.',
+                description_en: 'Mielle doesn’t like Turin; she frightens them. They see it as a sort of elusive shadow that laughs at their fears. They often feel uncomfortable, like prey, when she watches them. They crave attention, but not that sort of attention.\nMielle avoids Turin as much as possible and doesn’t feel at ease when she’s around. They feel that if they look away, Turin will be right behind them the very next second.',
+                iconPath: 'assets/Mielle/caiindyGuts.jpg'
+            },
+        ]
+    },
+
+    /* MIELLE - TXIKI */
+    {
+        id: 'mielle-txiki',
+        characterIds: ['mielle', 'txiki'],
+        opinions: [
+            {
+                authorId: 'txiki',
+                targetId: 'mielle',
+                note: 4,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Txiki n\'aime pas beaucoup Mielle. Sa façon de chercher l\'attention a tout prix sans prendre en considération les autres l\'agace. Txiki essaie donc ne pas interagir avec Mielle et n\'est pas très à l\'aise quand ol vient le voir. Sa gentilesse l\'empêche de l\'envoyer bouler purement et simplement donc Txiki aura plutôt tendance à lui suggérer d\'aller voir quelqu\'un d\'autre.\nTxiki déteste quand Mielle lui coupe la parole.',
+                description_en: 'Txiki isn’t very keen on Mielle. The way she seeks attention at all costs, without a thought for others, really gets on his nerves. So Txiki tries not to interact with Mielle and feels rather uncomfortable when they come to see him. His kindness prevents him from simply telling them to get lost, so Txiki tends instead to suggest that they go and see someone else.\nTxiki hates it when Mielle cuts him off.',
+                iconPath: 'assets/Txiki/Humain/Easy.png'
+            },
+            {
+                authorId: 'mielle',
+                targetId: 'txiki',
+                note: 6,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Mielle apprécie Txiki, ol le trouve gentil. Ol aime bien lui raconter ses histoires. Mielle peut aller chercher sa compagnie pour cette raison. Mielle trouve également que la forme de hippalectryon de Txiki très cool et peut lui faire des compliments dessus. Ol rêve de monter sur son dos et de s\'envoler.\nMielle a tendance à ne pas attendre que Txiki termine ses phrases et lui coupe régulièrement la parole.',
+                description_en: 'Mielle likes Txiki; she thinks he’s nice. She enjoys telling him her stories. Mielle might seek him out for that reason. Mielle also thinks Txiki’s Hippalectryon form is really cool and often compliments him on it. She dreams of climbing onto his back and flying away.\nMielle tends not to wait for Txiki to finish his sentences and regularly cuts him off.',
                 iconPath: 'assets/Mielle/caiindyGuts.jpg'
             },
         ]

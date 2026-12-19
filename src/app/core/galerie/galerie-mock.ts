@@ -1164,7 +1164,7 @@ export const GALERIES : Galerie[] = [
             "MadPixelle",
             "MadPixelle",
             "MissJho",
-            "newni2",
+            "newni",
             "Starscream",
             "veryawesomesauce",
             "Vukk",
