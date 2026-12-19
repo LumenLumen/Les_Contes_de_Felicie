@@ -28,10 +28,11 @@ export class PopupComponent implements OnInit {
   ngOnInit(): void {
     // Filtrer les avertissements en fonction des IDs reçus en paramètre
     if (this.showSpoilered){
-      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id) && warn.adultOnly == true);
+      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id));
     } else {
-      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id) && warn.adultOnly == false);
+      this.selectedWarns = this.allWarns.filter(warn => this.warningIds.includes(warn.id) && warn.adultOnly != true);
     }
+    console.log(this.selectedWarns.length);
   }
 
   // Méthode de validation pour fermer la pop-up

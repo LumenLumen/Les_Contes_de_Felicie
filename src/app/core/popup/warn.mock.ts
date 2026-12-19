@@ -48,7 +48,8 @@ export const WARNS : Warn[] = [
     {
         id : 9,
         libelle : "Mentions de la mort d'un personnage.",
-        label : "Mentions of death of a character."
+        label : "Mentions of death of a character.",
+        adultOnly : false
     },
     {
         id : 10,
