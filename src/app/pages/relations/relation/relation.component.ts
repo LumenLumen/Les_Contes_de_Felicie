@@ -56,7 +56,8 @@ export class RelationComponent implements OnChanges {
 
     this.galeriesRelation = this.relationsService.getGaleriesForRelation(
       this.relation,
-      this.galeries
+      this.galeries,
+      {includeGroupes : false}
     );
 
     const items: RelationGalleryItem[] = [];

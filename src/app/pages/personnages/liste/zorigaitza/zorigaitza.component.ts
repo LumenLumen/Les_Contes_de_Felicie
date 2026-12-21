@@ -8,5 +8,5 @@ import { BasePersonnageComponent } from '../personnage.component';
   templateUrl: './zorigaitza.component.html',
 })
 export class ZorigaitzaComponent extends BasePersonnageComponent{
-  themeColor = '#2e2a28';
+  themeColor = '#201e1d';
 }

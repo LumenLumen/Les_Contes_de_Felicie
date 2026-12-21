@@ -702,6 +702,34 @@ export const RELATIONS: Relation[] = [
         ]
     },
 
+    /* MILO - TURIN */
+    {
+        id: 'milo-turin',
+        characterIds: ['milo', 'turin'],
+        opinions: [
+            {
+                authorId: 'milo',
+                targetId: 'turin',
+                note: 6,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Milo considère Turin comme une personne étrange mais amicale. Elle l\'a parfois surpris mais il le prend comme un jeu et s\'en amuse. Tous les deux s\'entendent plutôt bien sans pour autant se considérer amis. Ils se retrouvent parfois avec d\'autres autour d\'un jeu de société.',
+                description_en: 'Milo sees Turin as a strange but friendly person. She has sometimes taken him by surprise, but he treats it as a game and finds it amusing. The two of them get on quite well, without necessarily considering themselves friends. They sometimes get together with others to play a board game.',
+                iconPath: 'assets/Milo/Chat/barntaroo.png'
+            },
+            {
+                authorId: 'turin',
+                targetId: 'milo',
+                note: 6,
+                type: 'Camarade',
+                type_en: 'Peer',
+                description: 'Turin apprécie Milo mais elle s\'intéresse assez peu à lui en tant que sujet de ses observations. Il est trop prévisible à son goût et elle sait que si elle le taquine trop, Azur finirait par lui tomber dessus malgré son départ de l\'orphelinat.\nTurin n\'est généralement pas loin quand Milo partage des biscuits avec les autres.',
+                description_en: 'Turin likes Milo, but she isn’t particularly interested in him as a subject of her observations. He’s too predictable for her liking, and she knows that if she teases him too much, Azur would eventually give him a telling-off, even though he’s left the orphanage.\nTurin is usually nearby when Milo shares biscuits with the others.',
+                iconPath: 'assets/Turin/llamacore.png'
+            },
+        ]
+    },
+
     /* PIGNÉ - THOO*/
     {
         id: 'pigne-thoo',

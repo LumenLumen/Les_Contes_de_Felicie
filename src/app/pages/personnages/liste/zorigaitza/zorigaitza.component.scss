@@ -1,11 +1,11 @@
 :host {
-    --bg-color: #2e2a28;
+    --bg-color: #201e1d;
     --main-color: #e6a129;
-    --secondary-color : #43321c;
+    --secondary-color : #9a360b;
     --tertiary-color: #d7c3b5;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6, a {
     color: var(--main-color);
     text-shadow: 0px 0px 4px var(--secondary-color);
 }
