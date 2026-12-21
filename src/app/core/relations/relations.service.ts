@@ -251,7 +251,7 @@ export class RelationsService {
         galeries: Galerie[] = GALERIES_RELATIONS,
         groupGaleries: Galerie[] = GALERIES_GROUPES
     ): Relation[] {
-        const { min, max, includeGroupes = true } = options;
+        const { min, max, includeGroupes = false } = options;
 
         return relations.filter((relation) => {
             const matchingGaleries = this.getGaleriesForRelation(
